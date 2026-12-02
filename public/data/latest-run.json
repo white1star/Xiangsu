@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T04:48:42.778Z",
+  "generatedAt": "2026-12-02T11:05:56.329Z",
   "mode": "weekly",
   "rulesVersion": "rv-329636b690",
   "window": {
@@ -8,7 +8,7 @@
   },
   "coverage": {
     "publishable": true,
-    "checked": 64,
+    "checked": 65,
     "required": 5,
     "missing": [],
     "zeroOutput": [
@@ -80,7 +80,7 @@
     ]
   },
   "bidOpenAudit": {
-    "generatedAt": "2026-12-02T04:48:42.778Z",
+    "generatedAt": "2026-12-02T11:05:56.329Z",
     "today": "2026-12-02",
     "backfilledOpenDates": 0,
     "summary": {
@@ -474,7 +474,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:30:06.383Z"
+      "checkedAt": "2026-12-02T10:47:27.153Z"
     },
     {
       "id": "ccteg-goods",
@@ -485,7 +485,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:30:46.172Z"
+      "checkedAt": "2026-12-02T10:48:06.762Z"
     },
     {
       "id": "ccteg-all",
@@ -496,7 +496,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:30:53.307Z"
+      "checkedAt": "2026-12-02T10:48:14.103Z"
     },
     {
       "id": "gsei-results",
@@ -507,7 +507,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:31:00.295Z"
+      "checkedAt": "2026-12-02T10:48:21.071Z"
     },
     {
       "id": "chnenergy-zbgg",
@@ -518,7 +518,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:31:04.545Z"
+      "checkedAt": "2026-12-02T10:48:25.344Z"
     },
     {
       "id": "zmzb-hw",
@@ -529,7 +529,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:31:05.959Z"
+      "checkedAt": "2026-12-02T10:48:26.884Z"
     },
     {
       "id": "mtzbw-leads",
@@ -540,7 +540,7 @@
       "accepted": 0,
       "failReason": "fetch failed",
       "notes": [],
-      "checkedAt": "2026-12-02T04:31:10.544Z"
+      "checkedAt": "2026-12-02T10:48:31.295Z"
     },
     {
       "id": "ccgp-search",
@@ -551,7 +551,7 @@
       "accepted": 0,
       "failReason": "平台反爬拦截（频繁访问/验证提示），未绕过，等待下次重试",
       "notes": [],
-      "checkedAt": "2026-12-02T04:32:01.538Z"
+      "checkedAt": "2026-12-02T10:49:22.287Z"
     },
     {
       "id": "gsnhcg-zbgg",
@@ -562,7 +562,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:32:01.566Z"
+      "checkedAt": "2026-12-02T10:49:22.316Z"
     },
     {
       "id": "gsnhcg-zhb",
@@ -573,7 +573,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:32:05.824Z"
+      "checkedAt": "2026-12-02T10:49:26.577Z"
     },
     {
       "id": "gsnhcg-zjgg",
@@ -584,7 +584,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:32:09.998Z"
+      "checkedAt": "2026-12-02T10:49:30.755Z"
     },
     {
       "id": "shanxi-ggzy-gc",
@@ -595,7 +595,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:32:14.172Z"
+      "checkedAt": "2026-12-02T10:49:34.934Z"
     },
     {
       "id": "shaanxi-ggzy-zb",
@@ -606,7 +606,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:32:15.313Z"
+      "checkedAt": "2026-12-02T10:49:35.873Z"
     },
     {
       "id": "shaanxi-ggzy-zj",
@@ -617,7 +617,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:32:16.160Z"
+      "checkedAt": "2026-12-02T10:49:36.726Z"
     },
     {
       "id": "nmg-ggzy-jy",
@@ -628,7 +628,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:32:16.984Z"
+      "checkedAt": "2026-12-02T10:49:37.557Z"
     },
     {
       "id": "xinjiang-ggzy-jy",
@@ -639,7 +639,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:32:17.946Z"
+      "checkedAt": "2026-12-02T10:49:38.480Z"
     },
     {
       "id": "guizhou-ggzy-gc",
@@ -650,7 +650,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:32:18.935Z"
+      "checkedAt": "2026-12-02T10:49:39.543Z"
     },
     {
       "id": "hlj-ggzy-zb",
@@ -661,7 +661,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:32:19.912Z"
+      "checkedAt": "2026-12-02T10:49:40.519Z"
     },
     {
       "id": "hlj-ggzy-zj",
@@ -672,7 +672,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:32:20.789Z"
+      "checkedAt": "2026-12-02T10:49:41.437Z"
     },
     {
       "id": "sichuan-ggzy-jy",
@@ -683,7 +683,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:32:21.614Z"
+      "checkedAt": "2026-12-02T10:49:42.263Z"
     },
     {
       "id": "liaoning-ggzy-jy",
@@ -694,7 +694,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:32:22.613Z"
+      "checkedAt": "2026-12-02T10:49:43.193Z"
     },
     {
       "id": "qinghai-ggzy-jy",
@@ -705,7 +705,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:32:23.666Z"
+      "checkedAt": "2026-12-02T10:49:44.305Z"
     },
     {
       "id": "jinneng-ggzy-gg",
@@ -716,7 +716,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:32:24.582Z"
+      "checkedAt": "2026-12-02T10:49:45.219Z"
     },
     {
       "id": "xjyg-ggzy-zb",
@@ -727,7 +727,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:32:25.454Z"
+      "checkedAt": "2026-12-02T10:49:46.083Z"
     },
     {
       "id": "xjyg-ggzy-zj",
@@ -738,7 +738,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:32:26.518Z"
+      "checkedAt": "2026-12-02T10:49:47.182Z"
     },
     {
       "id": "ego-chinacoal-notice",
@@ -749,7 +749,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:32:27.376Z"
+      "checkedAt": "2026-12-02T10:49:48.048Z"
     },
     {
       "id": "powerchina-notice",
@@ -760,7 +760,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:33:48.603Z"
+      "checkedAt": "2026-12-02T10:51:12.196Z"
     },
     {
       "id": "powerchina-result",
@@ -771,7 +771,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:34:40.112Z"
+      "checkedAt": "2026-12-02T10:52:04.023Z"
     },
     {
       "id": "cgs-zabxx",
@@ -782,7 +782,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:35:30.836Z"
+      "checkedAt": "2026-12-02T10:52:54.814Z"
     },
     {
       "id": "cgs-zobxx",
@@ -793,7 +793,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:35:31.871Z"
+      "checkedAt": "2026-12-02T10:52:55.823Z"
     },
     {
       "id": "baohua-invite",
@@ -804,7 +804,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:35:32.750Z"
+      "checkedAt": "2026-12-02T10:52:56.731Z"
     },
     {
       "id": "baohua-result",
@@ -815,7 +815,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:36:46.588Z"
+      "checkedAt": "2026-12-02T10:54:10.495Z"
     },
     {
       "id": "yfbzb-invite",
@@ -826,18 +826,18 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:38:00.391Z"
+      "checkedAt": "2026-12-02T10:55:24.195Z"
     },
     {
       "id": "yfbzb-win",
       "name": "乙方宝招标网（中标结果检索·线索）",
-      "status": "failed",
-      "pagesScanned": 0,
-      "discovered": 0,
+      "status": "ok",
+      "pagesScanned": 1,
+      "discovered": 2,
       "accepted": 0,
-      "failReason": "列表页 HTTP 500",
+      "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:38:01.404Z"
+      "checkedAt": "2026-12-02T10:55:25.168Z"
     },
     {
       "id": "datang-coal-bulletin",
@@ -848,7 +848,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:38:01.576Z"
+      "checkedAt": "2026-12-02T10:55:26.238Z"
     },
     {
       "id": "sdny-xunjia",
@@ -859,7 +859,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:38:04.355Z"
+      "checkedAt": "2026-12-02T10:55:29.137Z"
     },
     {
       "id": "sdny-result",
@@ -870,7 +870,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:38:09.188Z"
+      "checkedAt": "2026-12-02T10:55:34.094Z"
     },
     {
       "id": "sogou-wechat",
@@ -883,18 +883,18 @@
       "notes": [
         "回看窗口：2026-01-01 ~ 2026-12-02"
       ],
-      "checkedAt": "2026-12-02T04:38:13.657Z"
+      "checkedAt": "2026-12-02T10:55:38.579Z"
     },
     {
       "id": "qinyuan-invite",
       "name": "秦源招标电子招标平台（陕煤·招标/非招标/变更公告）",
       "status": "ok",
-      "pagesScanned": 6,
+      "pagesScanned": 7,
       "discovered": 1,
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:40:42.117Z"
+      "checkedAt": "2026-12-02T10:58:05.316Z"
     },
     {
       "id": "qinyuan-result",
@@ -905,7 +905,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:40:47.336Z"
+      "checkedAt": "2026-12-02T10:58:11.358Z"
     },
     {
       "id": "ceec-zbgg",
@@ -916,7 +916,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:40:50.648Z"
+      "checkedAt": "2026-12-02T10:58:14.196Z"
     },
     {
       "id": "cninfo-listed",
@@ -927,7 +927,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:40:52.856Z"
+      "checkedAt": "2026-12-02T10:58:16.431Z"
     },
     {
       "id": "ebnew-search",
@@ -938,7 +938,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:40:55.111Z"
+      "checkedAt": "2026-12-02T10:58:18.652Z"
     },
     {
       "id": "huaneng-search",
@@ -951,7 +951,7 @@
       "notes": [
         "未找到 Scrapling 运行环境（本地 .venv），本规则跳过（CI 环境预期）"
       ],
-      "checkedAt": "2026-12-02T04:41:40.642Z"
+      "checkedAt": "2026-12-02T10:59:04.333Z"
     },
     {
       "id": "ccteg-invite-goods",
@@ -962,7 +962,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:41:40.642Z"
+      "checkedAt": "2026-12-02T10:59:04.334Z"
     },
     {
       "id": "hbcoal-notice",
@@ -973,7 +973,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:41:48.361Z"
+      "checkedAt": "2026-12-02T10:59:12.032Z"
     },
     {
       "id": "ebidding-search",
@@ -984,7 +984,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:42:35.884Z"
+      "checkedAt": "2026-12-02T10:59:59.321Z"
     },
     {
       "id": "shihuan-search",
@@ -995,7 +995,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:43:06.831Z"
+      "checkedAt": "2026-12-02T11:00:30.191Z"
     },
     {
       "id": "sub-chnenergy",
@@ -1006,7 +1006,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:43:46.700Z"
+      "checkedAt": "2026-12-02T11:01:02.532Z"
     },
     {
       "id": "sub-zmzb",
@@ -1017,7 +1017,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:43:53.942Z"
+      "checkedAt": "2026-12-02T11:01:09.560Z"
     },
     {
       "id": "sub-ccteg",
@@ -1028,7 +1028,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:44:02.971Z"
+      "checkedAt": "2026-12-02T11:01:18.864Z"
     },
     {
       "id": "sub-jzbidding",
@@ -1039,7 +1039,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:44:15.277Z"
+      "checkedAt": "2026-12-02T11:01:31.268Z"
     },
     {
       "id": "sub-gsnhcg",
@@ -1050,7 +1050,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:44:46.566Z"
+      "checkedAt": "2026-12-02T11:02:02.548Z"
     },
     {
       "id": "sub-gsei",
@@ -1061,7 +1061,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:44:57.867Z"
+      "checkedAt": "2026-12-02T11:02:13.872Z"
     },
     {
       "id": "sub-sxzwfw",
@@ -1072,7 +1072,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:45:00.745Z"
+      "checkedAt": "2026-12-02T11:02:16.743Z"
     },
     {
       "id": "sub-sxbid",
@@ -1083,7 +1083,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:45:07.666Z"
+      "checkedAt": "2026-12-02T11:02:21.887Z"
     },
     {
       "id": "sub-ebnew",
@@ -1094,7 +1094,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:45:10.369Z"
+      "checkedAt": "2026-12-02T11:02:24.570Z"
     },
     {
       "id": "sub-vendor-tsshenzhou",
@@ -1105,7 +1105,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:45:12.456Z"
+      "checkedAt": "2026-12-02T11:02:26.340Z"
     },
     {
       "id": "sub-vendor-haiwang",
@@ -1116,7 +1116,7 @@
       "accepted": 0,
       "failReason": "fetch failed",
       "notes": [],
-      "checkedAt": "2026-12-02T04:45:16.502Z"
+      "checkedAt": "2026-12-02T11:02:30.179Z"
     },
     {
       "id": "sub-vendor-haina",
@@ -1127,7 +1127,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:45:47.095Z"
+      "checkedAt": "2026-12-02T11:03:00.544Z"
     },
     {
       "id": "sub-vendor-dfmc",
@@ -1138,7 +1138,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:45:51.258Z"
+      "checkedAt": "2026-12-02T11:03:04.591Z"
     },
     {
       "id": "sub-vendor-jinshi",
@@ -1149,7 +1149,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:45:54.463Z"
+      "checkedAt": "2026-12-02T11:03:07.471Z"
     },
     {
       "id": "sub-vendor-nuctech",
@@ -1160,7 +1160,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:46:00.286Z"
+      "checkedAt": "2026-12-02T11:03:13.365Z"
     },
     {
       "id": "sub-vendor-gzfriend",
@@ -1171,7 +1171,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:46:04.111Z"
+      "checkedAt": "2026-12-02T11:03:17.347Z"
     },
     {
       "id": "sub-vendor-chinataiho",
@@ -1182,7 +1182,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:46:07.283Z"
+      "checkedAt": "2026-12-02T11:03:20.387Z"
     },
     {
       "id": "sub-vendor-meiteng",
@@ -1193,7 +1193,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:46:10.484Z"
+      "checkedAt": "2026-12-02T11:03:23.617Z"
     },
     {
       "id": "sub-vendor-holysort",
@@ -1204,7 +1204,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:46:12.851Z"
+      "checkedAt": "2026-12-02T11:03:26.068Z"
     },
     {
       "id": "sub-vendor-abtrobot",
@@ -1215,7 +1215,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-02T04:46:15.520Z"
+      "checkedAt": "2026-12-02T11:03:28.985Z"
     }
   ],
   "coveredByNational": [
@@ -1243,11 +1243,11 @@
     "total": 29
   },
   "totals": {
-    "discovered": 158,
+    "discovered": 160,
     "accepted": 0,
     "acceptedWithAmount": 0,
     "vendorAccepted": 0,
-    "pendingReviewAdded": 0,
+    "pendingReviewAdded": 3,
     "wechatLeadAdded": 0,
     "rejected": 97,
     "reEnriched": 80
