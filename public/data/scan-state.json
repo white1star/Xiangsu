@@ -1,18 +1,18 @@
 {
   "national-ggzy": {
     "name": "全国公共资源交易平台",
-    "lastScanAt": "2026-12-07T10:30:03.168Z",
+    "lastScanAt": "2026-12-07T23:37:16.178Z",
     "lastStatus": "ok",
     "pagesScanned": 22,
     "discovered": 18,
     "firstSeenAt": "2026-09-30T21:30:03.861Z",
-    "lastNonZeroAt": "2026-12-07T10:30:03.168Z",
+    "lastNonZeroAt": "2026-12-07T23:37:16.178Z",
     "failReason": null,
     "notes": []
   },
   "ccteg-goods": {
     "name": "中国煤科电子采购平台",
-    "lastScanAt": "2026-12-07T10:30:44.301Z",
+    "lastScanAt": "2026-12-07T23:37:56.460Z",
     "lastStatus": "ok",
     "pagesScanned": 5,
     "discovered": 0,
@@ -23,7 +23,7 @@
   },
   "ccteg-all": {
     "name": "中国煤科电子采购平台（全部结果公告）",
-    "lastScanAt": "2026-12-07T10:30:51.634Z",
+    "lastScanAt": "2026-12-07T23:38:03.745Z",
     "lastStatus": "ok",
     "pagesScanned": 5,
     "discovered": 0,
@@ -34,7 +34,7 @@
   },
   "gsei-results": {
     "name": "甘肃经济信息网（中标结果栏目）",
-    "lastScanAt": "2026-12-07T10:30:58.732Z",
+    "lastScanAt": "2026-12-07T23:38:10.801Z",
     "lastStatus": "ok",
     "pagesScanned": 5,
     "discovered": 0,
@@ -67,7 +67,7 @@
   },
   "mtzbw-leads": {
     "name": "中国煤炭招标网（聚合线索）",
-    "lastScanAt": "2026-12-07T10:31:08.794Z",
+    "lastScanAt": "2026-12-07T23:38:20.588Z",
     "lastStatus": "failed",
     "pagesScanned": 0,
     "discovered": 0,
@@ -78,7 +78,7 @@
   },
   "ccgp-search": {
     "name": "中国政府采购网",
-    "lastScanAt": "2026-12-07T10:31:59.781Z",
+    "lastScanAt": "2026-12-07T23:39:11.582Z",
     "lastStatus": "failed",
     "pagesScanned": 0,
     "discovered": 0,
@@ -89,7 +89,7 @@
   },
   "chnenergy-zbgg": {
     "name": "国能e招（招标公告栏目）",
-    "lastScanAt": "2026-12-07T10:31:02.971Z",
+    "lastScanAt": "2026-12-07T23:38:15.055Z",
     "lastStatus": "ok",
     "pagesScanned": 1,
     "discovered": 0,
@@ -100,7 +100,7 @@
   },
   "zmzb-hw": {
     "name": "中煤招标与采购网（货物招标栏目）",
-    "lastScanAt": "2026-12-07T10:31:04.316Z",
+    "lastScanAt": "2026-12-07T23:38:16.374Z",
     "lastStatus": "ok",
     "pagesScanned": 3,
     "discovered": 0,
@@ -111,7 +111,7 @@
   },
   "gsnhcg-zbgg": {
     "name": "甘肃能化数字化采购管理平台（招标预审公告）",
-    "lastScanAt": "2026-12-07T10:31:59.952Z",
+    "lastScanAt": "2026-12-07T23:39:11.644Z",
     "lastStatus": "ok",
     "pagesScanned": 5,
     "discovered": 0,
@@ -122,7 +122,7 @@
   },
   "gsnhcg-zhb": {
     "name": "甘肃能化数字化采购管理平台（中标候选人公示）",
-    "lastScanAt": "2026-12-07T10:32:04.209Z",
+    "lastScanAt": "2026-12-07T23:39:15.906Z",
     "lastStatus": "ok",
     "pagesScanned": 5,
     "discovered": 0,
@@ -133,7 +133,7 @@
   },
   "gsnhcg-zjgg": {
     "name": "甘肃能化数字化采购管理平台（中标结果公告）",
-    "lastScanAt": "2026-12-07T10:32:08.393Z",
+    "lastScanAt": "2026-12-07T23:39:20.083Z",
     "lastStatus": "ok",
     "pagesScanned": 5,
     "discovered": 0,
@@ -144,7 +144,7 @@
   },
   "shanxi-ggzy-gc": {
     "name": "山西公共资源交易平台（工程建设）",
-    "lastScanAt": "2026-12-07T10:32:12.569Z",
+    "lastScanAt": "2026-12-07T23:39:24.259Z",
     "lastStatus": "ok",
     "pagesScanned": 1,
     "discovered": 0,
@@ -155,7 +155,7 @@
   },
   "shaanxi-ggzy-zb": {
     "name": "陕西公共资源交易平台（招标/资审公告）",
-    "lastScanAt": "2026-12-07T10:32:14.008Z",
+    "lastScanAt": "2026-12-07T23:39:25.501Z",
     "lastStatus": "ok",
     "pagesScanned": 1,
     "discovered": 0,
@@ -166,7 +166,7 @@
   },
   "shaanxi-ggzy-zj": {
     "name": "陕西公共资源交易平台（中标/成交公示）",
-    "lastScanAt": "2026-12-07T10:32:14.863Z",
+    "lastScanAt": "2026-12-07T23:39:26.357Z",
     "lastStatus": "ok",
     "pagesScanned": 1,
     "discovered": 0,
@@ -177,7 +177,7 @@
   },
   "nmg-ggzy-jy": {
     "name": "内蒙古公共资源交易网（交易信息）",
-    "lastScanAt": "2026-12-07T10:32:15.691Z",
+    "lastScanAt": "2026-12-07T23:39:27.184Z",
     "lastStatus": "ok",
     "pagesScanned": 1,
     "discovered": 0,
@@ -188,7 +188,7 @@
   },
   "xinjiang-ggzy-jy": {
     "name": "新疆公共资源交易网（交易信息）",
-    "lastScanAt": "2026-12-07T10:32:16.788Z",
+    "lastScanAt": "2026-12-07T23:39:28.152Z",
     "lastStatus": "ok",
     "pagesScanned": 1,
     "discovered": 0,
@@ -199,7 +199,7 @@
   },
   "guizhou-ggzy-gc": {
     "name": "贵州公共资源交易中心（工程建设交易公告）",
-    "lastScanAt": "2026-12-07T10:32:17.944Z",
+    "lastScanAt": "2026-12-07T23:39:29.170Z",
     "lastStatus": "ok",
     "pagesScanned": 1,
     "discovered": 0,
@@ -210,7 +210,7 @@
   },
   "hlj-ggzy-zb": {
     "name": "黑龙江公共资源交易网（招标/资审公告）",
-    "lastScanAt": "2026-12-07T10:32:18.922Z",
+    "lastScanAt": "2026-12-07T23:39:30.139Z",
     "lastStatus": "ok",
     "pagesScanned": 1,
     "discovered": 0,
@@ -221,7 +221,7 @@
   },
   "hlj-ggzy-zj": {
     "name": "黑龙江公共资源交易网（中标结果公示）",
-    "lastScanAt": "2026-12-07T10:32:19.894Z",
+    "lastScanAt": "2026-12-07T23:39:31.016Z",
     "lastStatus": "ok",
     "pagesScanned": 1,
     "discovered": 0,
@@ -232,7 +232,7 @@
   },
   "sichuan-ggzy-jy": {
     "name": "四川公共资源交易平台（交易信息）",
-    "lastScanAt": "2026-12-07T10:32:20.730Z",
+    "lastScanAt": "2026-12-07T23:39:31.840Z",
     "lastStatus": "ok",
     "pagesScanned": 1,
     "discovered": 0,
@@ -243,7 +243,7 @@
   },
   "liaoning-ggzy-jy": {
     "name": "辽宁公共资源交易平台（交易信息）",
-    "lastScanAt": "2026-12-07T10:32:21.657Z",
+    "lastScanAt": "2026-12-07T23:39:32.763Z",
     "lastStatus": "ok",
     "pagesScanned": 1,
     "discovered": 0,
@@ -254,7 +254,7 @@
   },
   "qinghai-ggzy-jy": {
     "name": "青海公共资源交易网（交易信息）",
-    "lastScanAt": "2026-12-07T10:32:22.647Z",
+    "lastScanAt": "2026-12-07T23:39:33.755Z",
     "lastStatus": "ok",
     "pagesScanned": 1,
     "discovered": 0,
@@ -265,7 +265,7 @@
   },
   "jinneng-ggzy-gg": {
     "name": "晋能控股招标采购平台（公告公示）",
-    "lastScanAt": "2026-12-07T10:32:23.537Z",
+    "lastScanAt": "2026-12-07T23:39:34.637Z",
     "lastStatus": "ok",
     "pagesScanned": 1,
     "discovered": 0,
@@ -276,7 +276,7 @@
   },
   "xjyg-ggzy-zb": {
     "name": "新疆阳光采购平台（招标预审公告）",
-    "lastScanAt": "2026-12-07T10:32:24.402Z",
+    "lastScanAt": "2026-12-07T23:39:35.494Z",
     "lastStatus": "ok",
     "pagesScanned": 1,
     "discovered": 0,
@@ -287,7 +287,7 @@
   },
   "xjyg-ggzy-zj": {
     "name": "新疆阳光采购平台（中标公告）",
-    "lastScanAt": "2026-12-07T10:32:25.400Z",
+    "lastScanAt": "2026-12-07T23:39:36.551Z",
     "lastStatus": "ok",
     "pagesScanned": 1,
     "discovered": 0,
@@ -298,40 +298,40 @@
   },
   "ego-chinacoal-notice": {
     "name": "中煤易购采购一体化平台（公告查询）",
-    "lastScanAt": "2026-12-07T10:32:26.250Z",
+    "lastScanAt": "2026-12-07T23:39:37.409Z",
     "lastStatus": "ok",
     "pagesScanned": 14,
     "discovered": 24,
     "firstSeenAt": "2026-09-30T21:31:55.321Z",
-    "lastNonZeroAt": "2026-12-07T10:32:26.250Z",
+    "lastNonZeroAt": "2026-12-07T23:39:37.409Z",
     "failReason": null,
     "notes": []
   },
   "powerchina-notice": {
     "name": "中国电建采购招标数智化平台（招采公告）",
-    "lastScanAt": "2026-12-07T10:33:45.530Z",
+    "lastScanAt": "2026-12-07T23:40:54.902Z",
     "lastStatus": "ok",
     "pagesScanned": 15,
     "discovered": 6,
     "firstSeenAt": "2026-09-30T21:33:06.806Z",
-    "lastNonZeroAt": "2026-12-07T10:33:45.530Z",
+    "lastNonZeroAt": "2026-12-07T23:40:54.902Z",
     "failReason": null,
     "notes": []
   },
   "powerchina-result": {
     "name": "中国电建采购招标数智化平台（中标/成交公示）",
-    "lastScanAt": "2026-12-07T10:34:37.260Z",
+    "lastScanAt": "2026-12-07T23:41:46.651Z",
     "lastStatus": "ok",
     "pagesScanned": 15,
     "discovered": 6,
     "firstSeenAt": "2026-09-30T21:33:57.471Z",
-    "lastNonZeroAt": "2026-12-07T10:34:37.260Z",
+    "lastNonZeroAt": "2026-12-07T23:41:46.651Z",
     "failReason": null,
     "notes": []
   },
   "cgs-zabxx": {
     "name": "中国地质调查局（招标信息）",
-    "lastScanAt": "2026-12-07T10:35:28.088Z",
+    "lastScanAt": "2026-12-07T23:42:37.624Z",
     "lastStatus": "ok",
     "pagesScanned": 1,
     "discovered": 0,
@@ -342,7 +342,7 @@
   },
   "cgs-zobxx": {
     "name": "中国地质调查局（中标信息）",
-    "lastScanAt": "2026-12-07T10:35:29.044Z",
+    "lastScanAt": "2026-12-07T23:42:38.654Z",
     "lastStatus": "ok",
     "pagesScanned": 1,
     "discovered": 0,
@@ -474,29 +474,29 @@
   },
   "yfbzb-invite": {
     "name": "乙方宝招标网（招标/采购检索·线索）",
-    "lastScanAt": "2026-12-07T10:37:58.091Z",
+    "lastScanAt": "2026-12-07T23:45:07.136Z",
     "lastStatus": "ok",
     "pagesScanned": 1,
     "discovered": 30,
     "firstSeenAt": "2026-09-30T21:41:16.075Z",
-    "lastNonZeroAt": "2026-12-07T10:37:58.091Z",
+    "lastNonZeroAt": "2026-12-07T23:45:07.136Z",
     "failReason": null,
     "notes": []
   },
   "yfbzb-win": {
     "name": "乙方宝招标网（中标结果检索·线索）",
-    "lastScanAt": "2026-12-07T10:37:59.123Z",
+    "lastScanAt": "2026-12-07T23:45:08.198Z",
     "lastStatus": "ok",
     "pagesScanned": 1,
     "discovered": 1,
     "firstSeenAt": "2026-09-30T21:41:17.063Z",
-    "lastNonZeroAt": "2026-12-07T10:37:59.123Z",
+    "lastNonZeroAt": "2026-12-07T23:45:08.198Z",
     "failReason": null,
     "notes": []
   },
   "datang-coal-bulletin": {
     "name": "大唐煤炭电子购销平台（竞价/采购公告）",
-    "lastScanAt": "2026-12-07T10:38:00.273Z",
+    "lastScanAt": "2026-12-07T23:45:09.288Z",
     "lastStatus": "ok",
     "pagesScanned": 3,
     "discovered": 0,
@@ -507,7 +507,7 @@
   },
   "sdny-xunjia": {
     "name": "山东能源集团在线询比价平台（询价公告）",
-    "lastScanAt": "2026-12-07T10:38:03.005Z",
+    "lastScanAt": "2026-12-07T23:45:12.173Z",
     "lastStatus": "ok",
     "pagesScanned": 5,
     "discovered": 0,
@@ -518,7 +518,7 @@
   },
   "sdny-result": {
     "name": "山东能源集团在线询比价平台（询价结果公示）",
-    "lastScanAt": "2026-12-07T10:38:07.984Z",
+    "lastScanAt": "2026-12-07T23:45:16.967Z",
     "lastStatus": "ok",
     "pagesScanned": 5,
     "discovered": 0,
@@ -529,7 +529,7 @@
   },
   "sogou-wechat": {
     "name": "微信公众号线索雷达（搜狗微信收录 + 公众号直搜）",
-    "lastScanAt": "2026-12-07T10:38:12.486Z",
+    "lastScanAt": "2026-12-07T23:45:21.428Z",
     "lastStatus": "ok",
     "pagesScanned": 19,
     "discovered": 0,
@@ -542,18 +542,18 @@
   },
   "qinyuan-invite": {
     "name": "秦源招标电子招标平台（陕煤·招标/非招标/变更公告）",
-    "lastScanAt": "2026-12-07T10:40:44.715Z",
+    "lastScanAt": "2026-12-07T23:47:48.641Z",
     "lastStatus": "ok",
     "pagesScanned": 6,
     "discovered": 1,
     "firstSeenAt": "2026-09-30T21:41:56.230Z",
-    "lastNonZeroAt": "2026-12-07T10:40:44.715Z",
+    "lastNonZeroAt": "2026-12-07T23:47:48.641Z",
     "failReason": null,
     "notes": []
   },
   "qinyuan-result": {
     "name": "秦源招标电子招标平台（陕煤·中标公示/中标公告）",
-    "lastScanAt": "2026-12-07T10:40:49.758Z",
+    "lastScanAt": "2026-12-07T23:47:53.521Z",
     "lastStatus": "ok",
     "pagesScanned": 6,
     "discovered": 0,
@@ -564,7 +564,7 @@
   },
   "ceec-zbgg": {
     "name": "中国能建电子采购平台（招标公告 / 资格预审公告）",
-    "lastScanAt": "2026-12-07T10:40:55.655Z",
+    "lastScanAt": "2026-12-07T23:47:59.334Z",
     "lastStatus": "ok",
     "pagesScanned": 3,
     "discovered": 0,
@@ -575,7 +575,7 @@
   },
   "baohua-invite": {
     "name": "宝华智慧招标共享平台（招标公告）",
-    "lastScanAt": "2026-12-07T10:35:29.912Z",
+    "lastScanAt": "2026-12-07T23:42:39.535Z",
     "lastStatus": "ok",
     "pagesScanned": 45,
     "discovered": 0,
@@ -586,7 +586,7 @@
   },
   "baohua-result": {
     "name": "宝华智慧招标共享平台（中标候选人/结果公示）",
-    "lastScanAt": "2026-12-07T10:36:44.059Z",
+    "lastScanAt": "2026-12-07T23:43:53.390Z",
     "lastStatus": "ok",
     "pagesScanned": 45,
     "discovered": 0,
@@ -597,29 +597,29 @@
   },
   "cninfo-listed": {
     "name": "巨潮资讯网（上市公司公告·美腾/泰禾）",
-    "lastScanAt": "2026-12-07T10:40:56.941Z",
+    "lastScanAt": "2026-12-07T23:48:00.694Z",
     "lastStatus": "ok",
     "pagesScanned": 2,
     "discovered": 1,
     "firstSeenAt": "2026-09-30T21:42:08.761Z",
-    "lastNonZeroAt": "2026-12-07T10:40:56.941Z",
+    "lastNonZeroAt": "2026-12-07T23:48:00.694Z",
     "failReason": null,
     "notes": []
   },
   "ebnew-search": {
     "name": "必联网（关键词检索）",
-    "lastScanAt": "2026-12-07T10:40:59.077Z",
+    "lastScanAt": "2026-12-07T23:48:02.826Z",
     "lastStatus": "ok",
     "pagesScanned": 14,
     "discovered": 53,
     "firstSeenAt": "2026-09-30T21:42:09.091Z",
-    "lastNonZeroAt": "2026-12-07T10:40:59.077Z",
+    "lastNonZeroAt": "2026-12-07T23:48:02.826Z",
     "failReason": null,
     "notes": []
   },
   "huaneng-search": {
     "name": "华能电子商务平台（采购专栏检索）",
-    "lastScanAt": "2026-12-07T10:41:45.375Z",
+    "lastScanAt": "2026-12-07T23:48:51.083Z",
     "lastStatus": "ok",
     "pagesScanned": 0,
     "discovered": 0,
@@ -632,18 +632,18 @@
   },
   "ccteg-invite-goods": {
     "name": "中国煤科电子采购平台（物资招标公告）",
-    "lastScanAt": "2026-12-07T10:41:45.376Z",
+    "lastScanAt": "2026-12-07T23:48:51.083Z",
     "lastStatus": "ok",
     "pagesScanned": 5,
     "discovered": 1,
     "firstSeenAt": "2026-09-30T21:42:34.263Z",
-    "lastNonZeroAt": "2026-12-07T10:41:45.376Z",
+    "lastNonZeroAt": "2026-12-07T23:48:51.083Z",
     "failReason": null,
     "notes": []
   },
   "hbcoal-notice": {
     "name": "淮北矿业电子招标采购平台（交易信息·线索）",
-    "lastScanAt": "2026-12-07T10:41:53.191Z",
+    "lastScanAt": "2026-12-07T23:48:58.970Z",
     "lastStatus": "ok",
     "pagesScanned": 36,
     "discovered": 0,
@@ -654,7 +654,7 @@
   },
   "ebidding-search": {
     "name": "国信e采招标投标交易平台（关键词检索）",
-    "lastScanAt": "2026-12-07T10:42:40.041Z",
+    "lastScanAt": "2026-12-07T23:49:46.782Z",
     "lastStatus": "ok",
     "pagesScanned": 22,
     "discovered": 0,
@@ -665,18 +665,18 @@
   },
   "shihuan-search": {
     "name": "十环招标网（关键词检索·线索）",
-    "lastScanAt": "2026-12-07T10:43:11.056Z",
-    "lastStatus": "ok",
-    "pagesScanned": 11,
-    "discovered": 12,
+    "lastScanAt": "2026-12-07T23:50:17.805Z",
+    "lastStatus": "failed",
+    "pagesScanned": 0,
+    "discovered": 0,
     "firstSeenAt": "2026-09-30T21:44:00.227Z",
     "lastNonZeroAt": "2026-12-07T10:43:11.056Z",
-    "failReason": null,
+    "failReason": "The operation was aborted due to timeout",
     "notes": []
   },
   "sub-chnenergy": {
     "name": "国家能源·国能e招（订阅）",
-    "lastScanAt": "2026-12-07T10:43:51.863Z",
+    "lastScanAt": "2026-12-07T23:50:47.806Z",
     "lastStatus": "ok",
     "pagesScanned": 6,
     "discovered": 0,
@@ -687,7 +687,7 @@
   },
   "sub-zmzb": {
     "name": "中煤集团·中煤招标网（订阅）",
-    "lastScanAt": "2026-12-07T10:43:59.281Z",
+    "lastScanAt": "2026-12-07T23:50:54.574Z",
     "lastStatus": "ok",
     "pagesScanned": 6,
     "discovered": 0,
@@ -698,7 +698,7 @@
   },
   "sub-ccteg": {
     "name": "中国煤科电子采购平台（订阅）",
-    "lastScanAt": "2026-12-07T10:44:08.429Z",
+    "lastScanAt": "2026-12-07T23:51:03.597Z",
     "lastStatus": "ok",
     "pagesScanned": 8,
     "discovered": 0,
@@ -709,18 +709,18 @@
   },
   "sub-jzbidding": {
     "name": "冀中能源电子招标（订阅）",
-    "lastScanAt": "2026-12-07T10:44:21.913Z",
+    "lastScanAt": "2026-12-07T23:51:16.354Z",
     "lastStatus": "ok",
     "pagesScanned": 8,
     "discovered": 1,
     "firstSeenAt": "2026-10-08T06:23:25.722Z",
-    "lastNonZeroAt": "2026-12-07T10:44:21.913Z",
+    "lastNonZeroAt": "2026-12-07T23:51:16.354Z",
     "failReason": null,
     "notes": []
   },
   "sub-gsnhcg": {
     "name": "甘肃煤炭交易中心（订阅）",
-    "lastScanAt": "2026-12-07T10:44:55.583Z",
+    "lastScanAt": "2026-12-07T23:51:50.059Z",
     "lastStatus": "ok",
     "pagesScanned": 12,
     "discovered": 0,
@@ -731,7 +731,7 @@
   },
   "sub-gsei": {
     "name": "甘肃经济信息网（订阅）",
-    "lastScanAt": "2026-12-07T10:45:06.903Z",
+    "lastScanAt": "2026-12-07T23:52:01.381Z",
     "lastStatus": "ok",
     "pagesScanned": 3,
     "discovered": 0,
@@ -742,18 +742,18 @@
   },
   "sub-sxzwfw": {
     "name": "山西公共资源·工程建设（订阅）",
-    "lastScanAt": "2026-12-07T10:45:09.773Z",
-    "lastStatus": "failed",
-    "pagesScanned": 0,
+    "lastScanAt": "2026-12-07T23:52:04.265Z",
+    "lastStatus": "ok",
+    "pagesScanned": 5,
     "discovered": 0,
     "firstSeenAt": "2026-10-08T06:23:34.665Z",
     "lastNonZeroAt": null,
-    "failReason": "The operation was aborted due to timeout",
+    "failReason": null,
     "notes": []
   },
   "sub-sxbid": {
     "name": "陕西公共资源交易网（订阅）",
-    "lastScanAt": "2026-12-07T10:45:39.774Z",
+    "lastScanAt": "2026-12-07T23:52:09.460Z",
     "lastStatus": "ok",
     "pagesScanned": 1,
     "discovered": 0,
@@ -764,29 +764,29 @@
   },
   "sub-ebnew": {
     "name": "必联网（订阅）",
-    "lastScanAt": "2026-12-07T10:45:42.480Z",
+    "lastScanAt": "2026-12-07T23:52:12.140Z",
     "lastStatus": "ok",
     "pagesScanned": 1,
     "discovered": 1,
     "firstSeenAt": "2026-10-08T06:23:41.716Z",
-    "lastNonZeroAt": "2026-12-07T10:45:42.480Z",
+    "lastNonZeroAt": "2026-12-07T23:52:12.140Z",
     "failReason": null,
     "notes": []
   },
   "sub-vendor-tsshenzhou": {
     "name": "唐山神州机械·新闻中心（订阅）",
-    "lastScanAt": "2026-12-07T10:45:45.894Z",
+    "lastScanAt": "2026-12-07T23:52:15.960Z",
     "lastStatus": "ok",
     "pagesScanned": 3,
     "discovered": 1,
     "firstSeenAt": "2026-10-08T06:23:44.854Z",
-    "lastNonZeroAt": "2026-12-07T10:45:45.894Z",
+    "lastNonZeroAt": "2026-12-07T23:52:15.960Z",
     "failReason": null,
     "notes": []
   },
   "sub-vendor-haiwang": {
     "name": "威海海王科技（订阅）",
-    "lastScanAt": "2026-12-07T10:45:49.694Z",
+    "lastScanAt": "2026-12-07T23:52:19.962Z",
     "lastStatus": "failed",
     "pagesScanned": 0,
     "discovered": 0,
@@ -797,7 +797,7 @@
   },
   "sub-vendor-haina": {
     "name": "枣庄海纳（订阅）",
-    "lastScanAt": "2026-12-07T10:46:19.982Z",
+    "lastScanAt": "2026-12-07T23:52:50.243Z",
     "lastStatus": "ok",
     "pagesScanned": 3,
     "discovered": 0,
@@ -808,7 +808,7 @@
   },
   "sub-vendor-dfmc": {
     "name": "丹东东方测控（订阅）",
-    "lastScanAt": "2026-12-07T10:46:24.114Z",
+    "lastScanAt": "2026-12-07T23:52:54.227Z",
     "lastStatus": "ok",
     "pagesScanned": 3,
     "discovered": 0,
@@ -819,12 +819,12 @@
   },
   "sub-vendor-jinshi": {
     "name": "湖北金石智能装备（订阅）",
-    "lastScanAt": "2026-12-07T10:46:26.956Z",
+    "lastScanAt": "2026-12-07T23:52:57.066Z",
     "lastStatus": "ok",
     "pagesScanned": 3,
     "discovered": 2,
     "firstSeenAt": "2026-10-08T06:24:02.777Z",
-    "lastNonZeroAt": "2026-12-07T10:46:26.956Z",
+    "lastNonZeroAt": "2026-12-07T23:52:57.066Z",
     "failReason": null,
     "notes": []
   },
@@ -841,7 +841,7 @@
   },
   "sub-vendor-nuctech": {
     "name": "同方威视（订阅）",
-    "lastScanAt": "2026-12-07T10:46:32.883Z",
+    "lastScanAt": "2026-12-07T23:53:02.845Z",
     "lastStatus": "ok",
     "pagesScanned": 3,
     "discovered": 0,
@@ -863,7 +863,7 @@
   },
   "sub-vendor-gzfriend": {
     "name": "赣州好朋友科技（订阅）",
-    "lastScanAt": "2026-12-07T10:46:36.514Z",
+    "lastScanAt": "2026-12-07T23:53:06.630Z",
     "lastStatus": "ok",
     "pagesScanned": 3,
     "discovered": 0,
@@ -874,7 +874,7 @@
   },
   "sub-vendor-chinataiho": {
     "name": "合肥泰禾卓海（订阅）",
-    "lastScanAt": "2026-12-07T10:46:39.636Z",
+    "lastScanAt": "2026-12-07T23:53:09.720Z",
     "lastStatus": "ok",
     "pagesScanned": 3,
     "discovered": 0,
@@ -885,7 +885,7 @@
   },
   "sub-vendor-meiteng": {
     "name": "美腾科技官网·美腾新闻（订阅）",
-    "lastScanAt": "2026-12-07T10:46:42.577Z",
+    "lastScanAt": "2026-12-07T23:53:12.719Z",
     "lastStatus": "ok",
     "pagesScanned": 2,
     "discovered": 0,
@@ -896,7 +896,7 @@
   },
   "sub-vendor-holysort": {
     "name": "霍里思特·网易号官方订阅（订阅）",
-    "lastScanAt": "2026-12-07T10:46:44.848Z",
+    "lastScanAt": "2026-12-07T23:53:15.121Z",
     "lastStatus": "ok",
     "pagesScanned": 2,
     "discovered": 0,
@@ -907,7 +907,7 @@
   },
   "sub-vendor-abtrobot": {
     "name": "合肥奥博特·新闻资讯（订阅）",
-    "lastScanAt": "2026-12-07T10:46:47.258Z",
+    "lastScanAt": "2026-12-07T23:53:17.549Z",
     "lastStatus": "ok",
     "pagesScanned": 2,
     "discovered": 0,
