@@ -8,6 +8,7 @@ import './table-fix.css';
 import './intelligence.css';
 import './platform-library.css';
 import './wechat.css';
+import './home.css';
 import { projectPhase, PROJECT_PHASES } from './project-phase.js';
 
 const PAGE_SIZE = 10;
@@ -15,14 +16,19 @@ const PHASE_OPTIONS = ['全部', '招标中', '待定标', '已中标', '已完�
 const LEDGER_COLUMNS = ['客户', '矿种', '产品线', '竞品', '金额', '项目阶段', '发布日期', '来源'];
 const WECHAT_COLUMNS = ['发布日期', '公众号', '标题（点击看原文）', '产品线', '信号', '检索路径'];
 
-// 金额列：已披露带阶段标签；未披露带出复核原因（避免表格看起来一片空白）
+// 缺失字段在表格里用浅灰占位，详情弹窗仍保留「未披露」及复核原因
+function displayCell(value) {
+  if (!value || value === '未披露') return <span className="cell-na" title="原文未披露">—</span>;
+  return value;
+}
+
+// 金额列：已披露带阶段标签；未披露只在表格里简洁显示，完整原因放在悬停提示和详情里
 function amountCell(item) {
   if (item.amount && !/未披露/.test(item.amount)) {
     return <span>{item.amount}{item.amountStage ? <span className="why"> · {item.amountStage}</span> : null}</span>;
   }
   const why = item.amountNote || '原文未披露金额，已逐条复核';
-  const short = why.length > 16 ? why.slice(0, 16) + '…' : why;
-  return <span className="amt-undisclosed" title={why}>未披露<span className="amt-why"> · {short}</span></span>;
+  return <span className="amt-undisclosed" title={why}>未披露</span>;
 }
 
 // 招标公告按开标核对派生状态；结果类按公告类型。供“招标状态”筛选。
@@ -78,7 +84,7 @@ function Feedback() {
   };
 
   return <>
-    <button className="feedback-fab" type="button" aria-haspopup="dialog" onClick={open}>
+    <button className="feedback-fab" type="button" aria-haspopup="dialog" aria-label="意见反馈" onClick={open}>
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
       <span>反馈</span>
     </button>
@@ -109,28 +115,57 @@ export default function App() {
   const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
   const current = Math.min(Math.max(1, pageNum), totalPages);
   const pageRows = filtered.slice((current - 1) * PAGE_SIZE, current * PAGE_SIZE);
-  const latestUpdate = useMemo(() => { const ds = rows.map(r => r.date).filter(Boolean).sort(); return ds.length ? ds[ds.length - 1] : '—'; }, []);
   const lastCrawl = (crawlStamp.lastCrawl || '').replace('T', ' ').slice(0, 16) || '—';
+  const hasFilter = line !== '全部' || competitor !== '全部' || stage !== '全部';
+  const resetFilters = () => { setLine('全部'); setCompetitor('全部'); setStage('全部'); setPageNum(1); };
   const select = (value, setter, key) => <Dropdown value={value} options={filterOptions(key)} onChange={next => { setter(next); setPageNum(1); }} />;
   const stageSelect = <Dropdown value={stage} options={PHASE_OPTIONS} onChange={next => { setStage(next); setPageNum(1); }} />;
 
   return <main className="shell">
     <header className="topbar">
-      <div className="brand"><span className="mark">◈</span><b>唐山像素智能</b></div>
+      <div className="brand">
+        <span className="mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span className="brand-text"><b>像素智能</b><small>竞品分析站</small></span>
+      </div>
       <div className="head-right">
-        <nav>{['情报台账', '公众号线索', '数据源'].map(item => <button className={page === item ? 'active' : ''} onClick={() => setPage(item)} key={item}>{item}</button>)}</nav>
-        <a className="nav-center" href="/">← 信息中心</a>
+        <nav aria-label="站点导航">{['情报台账', '公众号线索', '数据源'].map(item => <button type="button" className={page === item ? 'active' : ''} aria-current={page === item ? 'page' : undefined} onClick={() => setPage(item)} key={item}>{item}</button>)}</nav>
+        <a className="nav-center" href="/"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M19 12H5" /><path d="m11 18-6-6 6-6" /></svg>信息中心</a>
       </div>
     </header>
     <section className="workspace">
       {page === '情报台账' ? <>
-        <div className="filters">
+        <section className="ledger-hero" aria-labelledby="ledger-title">
+          <div className="ledger-hero-copy">
+            <h1 id="ledger-title">竞品招采情报</h1>
+            <p>聚焦 XRT 矿石智能分选与煤炭智能干选设备的公开招采与交易情报，每条记录保留官方原文证据。</p>
+            <div className="ledger-hero-tags"><span>XRT 矿石分选</span><span>煤炭智能干选</span><span>官方原文可追溯</span></div>
+          </div>
+          <div className="ledger-hero-stats">
+            <div className="hero-stat"><b className="num">{rows.length}</b><span>在库项目</span></div>
+            <div className="hero-stat"><b className="num">{wechatLeads.length}</b><span>公众号线索</span></div>
+            <div className="hero-stat"><b className="num">2</b><span>条产品线</span></div>
+            <div className="hero-stat" title={'最近抓取：' + lastCrawl}><b className="num">{lastCrawl.slice(0, 10)}</b><span>最近抓取</span></div>
+          </div>
+        </section>
+        <div className="filters ledger-filters">
           <div className="f-item"><span>产品线</span>{select(line, setLine, 'line')}</div>
           <div className="f-item"><span>竞品</span>{select(competitor, setCompetitor, 'competitor')}</div>
           <div className="f-item"><span>项目阶段</span>{stageSelect}</div>
+          {hasFilter && <button type="button" className="filter-reset" onClick={resetFilters}>重置筛选</button>}
+          <span className="filter-count">筛选结果 <b>{filtered.length}</b> / {rows.length} 个项目</span>
         </div>
-        <div className="tablebox"><table><thead><tr>{LEDGER_COLUMNS.map(item => <th key={item}>{item}</th>)}</tr></thead><tbody>{pageRows.map(item => <tr key={item.url} onClick={() => setSelected(item)}>{[item.buyer || '未披露', item.mineral || '未披露', item.line, item.competitor, amountCell(item), stageCell(item), item.date, <a href={item.url} target="_blank" rel="noreferrer" onClick={event => event.stopPropagation()}>{item.source} ↗</a>].map((value, index) => { const cls = index === 4 ? 'amt' : index === 5 ? 'stage-col' : ''; return <td className={cls} key={index} data-label={LEDGER_COLUMNS[index]}>{value}</td>; })}</tr>)}</tbody></table></div>
-        <footer><span>共 {filtered.length} 个项目（同项目招标/候选/中标公告已合并）　|　最近抓取：{lastCrawl}　|　第 {current}/{totalPages} 页</span><span className="pager"><button disabled={current <= 1} onClick={() => setPageNum(current - 1)}>上一页</button><button disabled={current >= totalPages} onClick={() => setPageNum(current + 1)}>下一页</button></span><span>点击任意记录查看证据摘要</span></footer>
+        <section className="ledger-card" aria-label="项目台账">
+          <div className="ledger-card-head">
+            <div><h2>项目台账</h2><span>同项目招标 / 候选 / 中标公告已合并去重</span></div>
+            <span className="ledger-pill">第 {current} / {totalPages} 页</span>
+          </div>
+          <div className="tablebox"><table><thead><tr>{LEDGER_COLUMNS.map(item => <th key={item}>{item}</th>)}</tr></thead><tbody>{pageRows.map(item => <tr key={item.url} tabIndex={0} onClick={() => setSelected(item)} onKeyDown={event => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); setSelected(item); } }}>{[displayCell(item.buyer), displayCell(item.mineral), item.line, displayCell(item.competitor), amountCell(item), stageCell(item), item.date, <a href={item.url} target="_blank" rel="noreferrer" onClick={event => event.stopPropagation()} onKeyDown={event => event.stopPropagation()}>{item.source} ↗</a>].map((value, index) => { const cls = index === 4 ? 'amt' : index === 5 ? 'stage-col' : ''; return <td className={cls} key={index} data-label={LEDGER_COLUMNS[index]}>{value}</td>; })}</tr>)}</tbody></table></div>
+        </section>
+        <footer className="ledger-foot">
+          <span>共 {filtered.length} 个项目（同项目招标/候选/中标公告已合并）　|　最近抓取：{lastCrawl}</span>
+          <span>点击任意记录查看证据摘要</span>
+          <span className="pager"><button type="button" disabled={current <= 1} onClick={() => setPageNum(current - 1)}>上一页</button><button type="button" disabled={current >= totalPages} onClick={() => setPageNum(current + 1)}>下一页</button></span>
+        </footer>
         {selected && <Detail item={selected} onClose={() => setSelected(null)} />}
       </> : page === '公众号线索' ? <WechatPage /> : <SourcePage />}
     </section>
@@ -155,9 +190,9 @@ function Dropdown({ value, options, onChange }) {
     return () => { document.removeEventListener('mousedown', closeOnOutside); document.removeEventListener('keydown', closeOnEscape); };
   }, [open]);
   return <div className={`dd${open ? ' open' : ''}`} ref={boxRef}>
-    <button type="button" className="dd-btn" aria-expanded={open} onClick={() => setOpen(next => !next)}>
+    <button type="button" className="dd-btn" aria-haspopup="listbox" aria-expanded={open} onClick={() => setOpen(next => !next)}>
       <span className="dd-value">{value}</span>
-      <span className="dd-caret" aria-hidden="true">▾</span>
+      <span className="dd-caret" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><path d="m6 9 6 6 6-6" /></svg></span>
     </button>
     <div className="dd-panel" role="listbox">
       {options.map(option => <button type="button" role="option" aria-selected={option === value} className={`dd-opt${option === value ? ' active' : ''}`} key={option} onClick={() => { onChange(option); setOpen(false); }}>{option}</button>)}
