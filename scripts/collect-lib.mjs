@@ -7,6 +7,7 @@ import { existsSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { buyerFromText, cleanBuyer, deriveMineral } from './record-quality.mjs';
 
 export const MINIMUM_PUBLISH_DATE = '2026-01-01';
 export const USER_AGENT = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36 Pixel-Intelligence-Monitor/2.0';
@@ -55,13 +56,33 @@ export function mapBidStatus(title, typeText = '') {
 
 export function extractAmount(text) {
   if (!text) return null;
+  // 补充协议调整后的合同总金额优先于原合同金额（如美腾 2026-11-26 进展公告：28,861,760 → 30,399,600 元）
+  const adjusted = text.match(/(?:合同总金额|合同金额)[^。；\n]{0,40}?调整为\s*(?:人民币|￥|¥)?\s*([\d,，]+(?:\.\d+)?)\s*(万元|元)/);
+  if (adjusted) {
+    const rawValue = Number(adjusted[1].replace(/[,，]/g, ''));
+    if (Number.isFinite(rawValue) && rawValue > 0) {
+      const wan = adjusted[2] === '万元' ? rawValue : rawValue / 10000;
+      return { display: `${wan.toFixed(2)}万元`, raw: adjusted[0].slice(0, 80) };
+    }
+  }
+  // 候选人报价（单位写在冒号前，如“投标报价（万元）：196.0”）与云南评标表格“价格类型：(万元) 报价：1360.35”
+  const quoteWan = text.match(/投标报价\s*[（(]?\s*万元\s*[）)]?\s*[：:]\s*([\d,，]+(?:\.\d+)?)/)
+    || text.match(/价格类型\s*[：:]\s*[（(]?\s*万元\s*[）)]?\s*报价\s*[：:]\s*([\d,，]+(?:\.\d+)?)/);
+  if (quoteWan) {
+    const rawValue = Number(quoteWan[1].replace(/[,，]/g, ''));
+    if (Number.isFinite(rawValue) && rawValue > 0) {
+      return { display: `${rawValue.toFixed(2)}万元`, raw: quoteWan[0].slice(0, 80) };
+    }
+  }
   // [正则, 单位捕获组索引]；单位组缺失时按“元”处理。表格版式的宽松规则要求金额≥4位数字，避免误抓工期/得分。
   const patterns = [
-    [/(?:中标|成交|合同|报价|投标)[^。；：\n]{0,14}?(?:价格?|金额|总价)[（(]?[^：:为\d]{0,8}[：:为]?\s*(?:人民币|￥|¥)?\s*([\d,，]+(?:\.\d+)?)\s*(万元|元)/, 2],
-    [/(?:中标|成交)价[：:为]?\s*(?:人民币|￥|¥)?\s*([\d,，]+(?:\.\d+)?)\s*(万元|元)/, 2],
+    [/(?:中标|成交|合同|报价|投标)[^。；：\n]{0,14}?(?:价格?|金额|总价)[（(]?[^：:为\d]{0,8}[：:为]?\s*(?:人民币|￥|¥)?\s*([\d,，]+(?:\.\d+)?)\s*[（(]?(万元|元)[）)]?/, 2],
+    [/(?:中标|成交)价[：:为]?\s*(?:人民币|￥|¥)?\s*([\d,，]+(?:\.\d+)?)\s*[（(]?(万元|元)[）)]?/, 2],
+    [/中标价格[：:]\s*(?:人民币|￥|¥)?\s*([\d,，]+(?:\.\d+)?)\s*[（(]?(万元|元)[）)]?/, 2],
     [/小写[：:\s]*[（(]?\s*(?:人民币|￥|¥)?\s*([\d,，]{4,}(?:\.\d+)?)\s*[（(]?\s*元/, null],
     [/投标报价[（(]?元?[）)]?\s*[：:]?\s*([\d,，]{4,}(?:\.\d+)?)\s*元/, null],
     [/(?:中标|成交)(?:价格|金额)[\s\S]{0,160}?([\d,，]{4,}(?:\.\d{1,4})?)\s*元/, null],
+    [/成交金额[\s\S]{0,160}?([\d,，]+(?:\.\d+)?)\s*(万元|元)/, 2],
   ];
   for (const [pattern, unitIndex] of patterns) {
     const match = text.match(pattern);
@@ -79,6 +100,7 @@ export function extractAmount(text) {
 export function extractWinner(text) {
   if (!text) return null;
   const patterns = [
+    /成交供应商[\s\S]{0,160}?\b1\s+([^\s，。；、：:<]{4,42}?(?:股份有限公司|有限公司|公司|集团|厂|研究院|研究所|中心|合伙企业))/,
     /(?:第一(?:中标)?候选人|中标候选人1|候选人一)[^：:]{0,10}[：:名称]*\s*([^，。；、：:\s<]{4,42}?(?:股份有限公司|有限公司|公司|集团|厂|研究院|研究所|中心|合伙企业))/,
     /(?:中标(?:单位|人|供应商)|成交(?:单位|人|供应商)|供应商名称)[（(]?[^：:）)]{0,8}[）)]?[：:为]\s*([^，。；、：:\s<]{4,42}?(?:股份有限公司|有限公司|公司|集团|厂|研究院|研究所|中心|合伙企业))/,
     /(?:中标|成交)(?:单位|人|供应商)(?:名称)?\s+([^\s，。；、：:<]{4,42}?(?:股份有限公司|有限公司|公司|集团|厂|研究院|研究所|中心|合伙企业))/,
@@ -124,21 +146,9 @@ export function extractBudget(text) {
   return null;
 }
 
-// 抽取招标人/采购人/建设单位（招标公告中的采购方）。
+// 抽取招标人/采购人/建设单位（招标公告中的采购方）。仅认冒号/为/名称等明示锚点，避免抓到“向招标人提出异议”这类正文噪声。
 export function extractBuyer(text) {
-  if (!text) return null;
-  const patterns = [
-    /(?:招标人|采购人|建设单位)[^。；\n]{0,4}?[：:为]\s*([^，。；、\s<]{4,42}?(?:公司|集团|厂|研究院|研究所|中心|局|矿|能源|煤业|矿业|有限责任公司|股份有限公司))/,
-    /(招标人|采购人|建设单位)[^。；\n]{0,4}?\s*([^，。；、\s<]{4,42}?(?:公司|集团|厂|研究院|研究所|中心|局|矿|能源|煤业|矿业|有限责任公司|股份有限公司))/,
-    /([^，。；、\s<]{4,42}?(?:招标有限责任公司|咨询有限公司|采购代理机构))/,
-  ];
-  for (const pattern of patterns) {
-    const match = text.match(pattern);
-    if (!match) continue;
-    const name = (match[2] || match[1]).replace(/^(?:招标人|采购人|建设单位)[*＊：:]?/, '').trim();
-    if (name.length >= 4) return name;
-  }
-  return null;
+  return buyerFromText(text);
 }
 
 // 抽取采购内容/设备型号/数量摘要（如“采购N台智能干选机”）。
@@ -325,8 +335,10 @@ export function applyDetailBody(candidate, body) {
     candidate.bidOpenDate = extractBidOpenDate(body) || null;
   }
   if (budget) candidate.budget = budget.display;
-  if (buyer) candidate.buyer = buyer;
+  // extractBuyer 可能因正文顺序只拿到截断值；优先用完整正文再次修正，并补矿种归一
+  candidate.buyer = cleanBuyer(buyer || candidate.buyer, { title: candidate.title, text: body }) || buyerFromText(body) || candidate.buyer || null;
   if (procurement) candidate.procurement = procurement;
+  candidate.mineral = deriveMineral(candidate.mineral, { ...candidate, evidence: candidate.evidence, procurement });
   return candidate;
 }
 
@@ -1261,6 +1273,9 @@ export async function runCninfoAdapter(rule, window, limits = {}) {
         const amount = extractAmount(bodyText);
         candidate.amount = amount ? amount.display : '未披露';
         if (!amount) candidate.amountNote = '上市公司公告 PDF 原文未载明成交金额或未自动识别，详见公告原文';
+        const pdfBuyer = buyerFromText(bodyText);
+        if (pdfBuyer) candidate.buyer = pdfBuyer;
+        candidate.mineral = deriveMineral(candidate.mineral, { ...candidate, evidence: candidate.evidence });
         result.candidates.push(candidate);
         await sleep(rule.requestDelayMs ?? 1200);
       }

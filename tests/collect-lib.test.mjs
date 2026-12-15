@@ -1,6 +1,6 @@
 ﻿import assert from 'node:assert/strict';
 import test from 'node:test';
-import { applyDetailBody, buildWindow, canonicalLine, classifyLine, cleanVendorTitle, extractAmount, extractAnchors, extractBidOpenDate, extractDateFromUrl, extractVendorItems, extractWinner, fetchText, mapBidStatus, mapVendorSignal, normalizeDate, parseScraplingJsonRows, parseScraplingRenderedItems, runSubscribeAdapter, VENDOR_AUTHORITY } from '../scripts/collect-lib.mjs';
+import { applyDetailBody, buildWindow, canonicalLine, classifyLine, cleanVendorTitle, extractAmount, extractAnchors, extractBidOpenDate, extractBuyer, extractDateFromUrl, extractVendorItems, extractWinner, fetchText, mapBidStatus, mapVendorSignal, normalizeDate, parseScraplingJsonRows, parseScraplingRenderedItems, runSubscribeAdapter, VENDOR_AUTHORITY } from '../scripts/collect-lib.mjs';
 import { mergePendingLeads } from '../scripts/weekly-run.mjs';
 
 test('normalizeDate handles Chinese and dash formats', () => {
@@ -62,6 +62,27 @@ test('extractWinner reads winner only from explicit disclosure', () => {
   assert.equal(extractWinner('中标候选人公示 第一名 单位名称 天津美腾科技股份有限公司 投标报价'), '天津美腾科技股份有限公司');
   assert.equal(extractWinner('中标候选人名称 资质 排序 001 1 甘肃煤炭第一工程有限责任公司 建筑工程施工总承包'), '甘肃煤炭第一工程有限责任公司');
   assert.equal(extractWinner('中标候选人名称*河北澳兰机械设备进出口有限公司 报价 868000元'), '河北澳兰机械设备进出口有限公司', '须剥离表格标签前缀');
+  assert.equal(
+    extractWinner('四、评审结果：序号 成交供应商 标段名称 成交金额 1 霍里思特科技（浙江）有限公司 内蒙古某智能分选系统项目 355万元'),
+    '霍里思特科技（浙江）有限公司',
+    '结果公告表格里的“成交供应商”行也要能识别',
+  );
+});
+
+test('extractAmount handles candidate quotes, adjusted contract totals and parenthesized yuan', () => {
+  assert.equal(extractAmount('1、第一中标候选人：唐山神州机械集团有限公司投标报价（万元）：196.0质量标准').display, '196.00万元');
+  assert.equal(extractAmount('是否拟中标人：是 评标排名：1 价格类型：(万元) 报价：1360.35 得分：89.16').display, '1360.35万元');
+  assert.equal(extractAmount('中标价格：￥ 2233800.00(元) 二、其他公示内容').display, '223.38万元');
+  assert.equal(extractAmount('近日签署补充协议，合同总金额由人民币28,861,760元（含税）调整为30,399,600元（含税）').display, '3039.96万元');
+  assert.equal(extractAmount('成交供应商 标段名称 成交金额 1 霍里思特科技（浙江）有限公司 某项目 355万元').display, '355.00万元');
+});
+
+test('extractBuyer only trusts explicit buyer labels and keeps full legal names', () => {
+  assert.equal(extractBuyer('采购人信息： 名称：内蒙古山金昶泰矿业有限责任公司 地址：内蒙古'), '内蒙古山金昶泰矿业有限责任公司');
+  assert.equal(extractBuyer('四、联系方式 招标人：中煤科工集团沈阳设计研究院有限公司 办公地址：沈阳市'), '中煤科工集团沈阳设计研究院有限公司');
+  assert.equal(extractBuyer('招标人：包头钢铁（集团）有限责任公司 地址：内蒙古包头市'), '包头钢铁（集团）有限责任公司');
+  assert.equal(extractBuyer('投标人或其他利害关系人对招标人提出书面异议的，应首先向招标人提出'), null, '正文里泛指的“招标人”不能当成采购人');
+  assert.equal(extractBuyer('与天津中矿新材料科技有限公司（以下简称“天津中矿”）签订了《智能干选机买卖合同》'), '天津中矿新材料科技有限公司');
 });
 
 test('buildWindow enforces the 2026 scope floor', () => {

@@ -3,6 +3,7 @@
 // 输出: src/data/intelligence.json（分组后，前端消费）
 // 该脚本是抓取管道的固定末级步骤：weekly-run.mjs 写完平铺数据后自动调用
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { cleanBuyer } from './record-quality.mjs';
 
 const FLAT = 'src/data/intelligence.flat.json';
 const OUT = 'src/data/intelligence.json';
@@ -46,6 +47,7 @@ const HINTS = [
   [/石头梅.*干选机采购|选煤工艺改造项目-干选机/, 'HINT::石头梅一号选煤工艺改造干选机采购'],
   [/百贯沟煤业.*TDS智能选矸系统/, 'HINT::崇信百贯沟TDS智能选矸系统'],
   [/铁煤集团.*第98批.*智能选矸/, 'HINT::铁煤98批智能选矸'],
+  [/达旺矿业.*汪家寨煤矿.*智能干选系统/, 'HINT::贵州达旺汪家寨智能干选EPC'],
 ];
 function keyOf(r) {
   const t = r.title || '';
@@ -117,6 +119,9 @@ for (const [k, arr] of groups) {
   for (const f of ['buyer', 'budget', 'procurement', 'bidOpenDate', 'openStatus', 'specs', 'amountNote', 'region', 'sourceAuthority', 'mineral']) {
     if (!proj[f]) { const v = tl.map(r => r[f]).find(Boolean); if (v) proj[f] = v; }
   }
+  // 采购人：同一项目内不同阶段可能抓取到截断/噪声名称，取标题与证据归一后最完整的规范主体
+  const buyerCandidates = [...new Set(tl.map(r => cleanBuyer(r.buyer, { title: r.title, text: r.evidence })).filter(Boolean))];
+  if (buyerCandidates.length) proj.buyer = buyerCandidates.sort((a, b) => b.length - a.length)[0];
   // 矿种：同一项目内若最高阶段标了"未披露"，应从其他阶段取真实矿种（"未披露"视为空）
   if (!proj.mineral || proj.mineral === '未披露') {
     const mv = tl.map(r => r.mineral).find(x => x && x !== '未披露');

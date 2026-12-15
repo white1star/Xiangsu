@@ -13,6 +13,7 @@ import os from 'node:os';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { ADAPTERS, buildWindow, enrichFromOfficialDetail, MINIMUM_PUBLISH_DATE as MIN_DATE, VENDOR_AUTHORITY, WECHAT_AUTHORITY, classifyLine, mapVendorSignal, canonicalLine } from './collect-lib.mjs';
+import { enrichRecordFields, isUnknown } from './record-quality.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const rulesFile = path.join(root, 'config', 'scan-rules.json');
@@ -87,36 +88,39 @@ export function mergeCandidates(existing, candidates) {
   const knownKeys = new Set(existing.map(record => `${record.title}|${record.publishDate || record.date}`));
   const added = []; const rejected = [];
   for (const candidate of candidates) {
-    const validation = validateCandidate(candidate);
-    if (!validation.valid) { rejected.push({ title: candidate.title, url: candidate.url, source: candidate.source, reason: validation.reason }); continue; }
-    const key = `${candidate.title}|${candidate.publishDate}`;
-    if (knownUrls.has(candidate.url) || knownKeys.has(key)) continue;
-    knownUrls.add(candidate.url); knownKeys.add(key);
-    const isVendor = candidate.sourceAuthority === VENDOR_AUTHORITY;
-    const isMirror = candidate.sourceAuthority === '公开';
+    // 入库前先按规则归一采购人与矿种（仅用标题/证据明示信息），再校验；识别不了矿种的记录不入主台账
+    const normalized = enrichRecordFields(candidate);
+    const validation = validateCandidate(normalized);
+    if (!validation.valid) { rejected.push({ title: normalized.title, url: normalized.url, source: normalized.source, reason: validation.reason }); continue; }
+    if (isUnknown(normalized.mineral)) { rejected.push({ title: normalized.title, url: normalized.url, source: normalized.source, reason: '缺少矿种信息（标题与证据均未明示），转待复核' }); continue; }
+    const key = `${normalized.title}|${normalized.publishDate}`;
+    if (knownUrls.has(normalized.url) || knownKeys.has(key)) continue;
+    knownUrls.add(normalized.url); knownKeys.add(key);
+    const isVendor = normalized.sourceAuthority === VENDOR_AUTHORITY;
+    const isMirror = normalized.sourceAuthority === '公开';
     const record = {
-      id: `auto-${Buffer.from(candidate.url).toString('base64url').slice(0, 14)}`,
-      title: candidate.title,
-      line: candidate.line || '待核实',
-      competitor: candidate.competitor || '未披露',
-      winner: candidate.bidStatus === '已中标' && candidate.competitor && candidate.competitor !== '未披露' ? candidate.competitor : undefined,
-      region: candidate.region || '待核实',
-      mineral: candidate.mineral || '未披露',
-      amount: candidate.amount || '未披露',
-      amountNote: candidate.amount ? null : (candidate.amountNote || null),
-      budget: candidate.budget || null,
-      buyer: candidate.buyer || null,
-      procurement: candidate.procurement || null,
-      bidOpenDate: candidate.bidOpenDate || null,
-      bid: candidate.bidStatus,
-      bidStatus: candidate.bidStatus,
-      source: candidate.source,
+      id: `auto-${Buffer.from(normalized.url).toString('base64url').slice(0, 14)}`,
+      title: normalized.title,
+      line: normalized.line || '待核实',
+      competitor: normalized.competitor || '未披露',
+      winner: normalized.bidStatus === '已中标' && normalized.competitor && normalized.competitor !== '未披露' ? normalized.competitor : undefined,
+      region: normalized.region || '待核实',
+      mineral: normalized.mineral || '未披露',
+      amount: normalized.amount || '未披露',
+      amountNote: normalized.amount ? null : (normalized.amountNote || null),
+      budget: normalized.budget || null,
+      buyer: normalized.buyer || null,
+      procurement: normalized.procurement || null,
+      bidOpenDate: normalized.bidOpenDate || null,
+      bid: normalized.bidStatus,
+      bidStatus: normalized.bidStatus,
+      source: normalized.source,
       sourceAuthority: isVendor ? VENDOR_AUTHORITY : (isMirror ? '公开' : '官方公开'),
-      date: candidate.publishDate,
-      publishDate: candidate.publishDate,
+      date: normalized.publishDate,
+      publishDate: normalized.publishDate,
       confidence: (isVendor || isMirror) ? '中' : '高',
-      url: candidate.url,
-      evidence: candidate.evidence,
+      url: normalized.url,
+      evidence: normalized.evidence,
     };
     if (!record.amountNote) delete record.amountNote;
     if (!record.winner) delete record.winner;
@@ -318,20 +322,22 @@ async function reEnrichUndisclosed(records, limit = 80) {
   let done = 0;
   for (const r of records) {
     if (done >= limit) break;
-    const needsAmount = !r.amount || r.amount === '未披露';
+    const needsAmount = isUnknown(r.amount);
     const needsBudget = !r.budget;
-    const needsComp = (!r.competitor || r.competitor === '未披露') && (r.bid === '中标候选人' || r.bid === '已中标');
+    const needsComp = isUnknown(r.competitor) && (r.bid === '中标候选人' || r.bid === '已中标');
     const needsBuyer = !r.buyer;
     const needsProc = !r.procurement;
-    if (!r.url || (!needsAmount && !needsBudget && !needsComp && !needsBuyer && !needsProc)) continue;
+    const needsMineral = isUnknown(r.mineral);
+    if (!r.url || (!needsAmount && !needsBudget && !needsComp && !needsBuyer && !needsProc && !needsMineral)) continue;
     try {
-      const cand = await enrichFromOfficialDetail({ url: r.url, bidStatus: r.bid, line: r.line }, r.url);
-      if (cand.amount && cand.amount !== '未披露' && (!r.amount || r.amount === '未披露')) r.amount = cand.amount;
+      const cand = await enrichFromOfficialDetail({ url: r.url, title: r.title, bidStatus: r.bid, line: r.line }, r.url);
+      if (cand.amount && cand.amount !== '未披露' && isUnknown(r.amount)) r.amount = cand.amount;
       if (cand.budget && !r.budget) r.budget = cand.budget;
-      if (cand.competitor && cand.competitor !== '未披露' && (!r.competitor || r.competitor === '未披露')) r.competitor = cand.competitor;
-      if (cand.buyer && !r.buyer) r.buyer = cand.buyer;
+      if (cand.competitor && cand.competitor !== '未披露' && isUnknown(r.competitor)) r.competitor = cand.competitor;
+      if (cand.buyer && (!r.buyer || cand.buyer.length > String(r.buyer).length)) r.buyer = cand.buyer;
       if (cand.procurement && !r.procurement) r.procurement = cand.procurement;
       if (cand.bidOpenDate && !r.bidOpenDate) r.bidOpenDate = cand.bidOpenDate;
+      if (cand.mineral && cand.mineral !== '未披露' && isUnknown(r.mineral)) r.mineral = cand.mineral;
     } catch { /* 抓取失败保留原值 */ }
     done += 1;
     await sleep(600);
@@ -350,7 +356,16 @@ async function runRule(rule, window, mode) {
   try {
     const limits = mode === 'backfill' ? { maxPages: rule.maxPages ?? 10, maxDetails: 250 } : { maxPages: Math.min(rule.maxPages ?? 3, 5), maxDetails: 30 };
     const output = await adapter(rule, window, limits);
-    return { sourceId: rule.id, name: rule.name, status: 'ok', checkedAt: startedAt, pagesScanned: output.pagesScanned, discovered: output.discovered, candidates: output.candidates, notes: output.notes || [] };
+    // 规则级范围过滤：各适配器统一执行 rule.titleBlocklist（不接管全局分类器 classifyLine）
+    const blockPatterns = (rule.titleBlocklist || []).map(source => new RegExp(source));
+    let notes = output.notes || [];
+    if (blockPatterns.length) {
+      const before = output.candidates.length;
+      output.candidates = output.candidates.filter(candidate => !blockPatterns.some(re => re.test(String(candidate.title || ''))));
+      const dropped = before - output.candidates.length;
+      if (dropped > 0) notes = [...notes, `规则级范围过滤 ${dropped} 条`];
+    }
+    return { sourceId: rule.id, name: rule.name, status: 'ok', checkedAt: startedAt, pagesScanned: output.pagesScanned, discovered: output.discovered, candidates: output.candidates, notes };
   } catch (error) {
     return { sourceId: rule.id, name: rule.name, status: 'failed', checkedAt: startedAt, error: error.message, pagesScanned: 0, discovered: 0, candidates: [], notes: [] };
   }
