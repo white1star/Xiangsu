@@ -1,20 +1,23 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import rows from './data/intelligence.json';
-import wechatLeads from './data/wechat-leads.json';
 import crawlStamp from './data/crawl_stamp.json';
 import platformLibrary from '../config/platform-library.json';
 import './styles.css';
 import './table-fix.css';
 import './intelligence.css';
 import './platform-library.css';
-import './wechat.css';
 import './home.css';
 import { projectPhase, PROJECT_PHASES } from './project-phase.js';
 
 const PAGE_SIZE = 10;
 const PHASE_OPTIONS = ['全部', '招标中', '待定标', '已中标', '已完成', '已终止'];
 const LEDGER_COLUMNS = ['客户', '矿种', '产品线', '竞品', '金额', '项目阶段', '发布日期', '来源'];
-const WECHAT_COLUMNS = ['发布日期', '公众号', '标题（点击看原文）', '产品线', '信号', '检索路径'];
+const MINERAL_TOKENS = ['多金属', '石灰石', '硅石', '煤', '磷', '金', '钨', '钼', '铜', '铅', '锌', '锡', '银', '锑', '铁'];
+const COVERED_MINERALS = new Set();
+for (const item of rows) {
+  const value = String(item.mineral || '').replace(/未披露/g, '').replace(/煤炭/g, '煤').replace(/钨矿/g, '钨');
+  for (const token of MINERAL_TOKENS) if (value.includes(token)) COVERED_MINERALS.add(token);
+}
 
 // 缺失字段在表格里用浅灰占位，详情弹窗仍保留「未披露」及复核原因
 function displayCell(value) {
@@ -128,7 +131,7 @@ export default function App() {
         <span className="brand-text"><b>像素智能</b><small>竞品分析站</small></span>
       </div>
       <div className="head-right">
-        <nav aria-label="站点导航">{['情报台账', '公众号线索', '数据源'].map(item => <button type="button" className={page === item ? 'active' : ''} aria-current={page === item ? 'page' : undefined} onClick={() => setPage(item)} key={item}>{item}</button>)}</nav>
+        <nav aria-label="站点导航">{['情报台账', '数据源'].map(item => <button type="button" className={page === item ? 'active' : ''} aria-current={page === item ? 'page' : undefined} onClick={() => setPage(item)} key={item}>{item}</button>)}</nav>
         <a className="nav-center" href="/"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M19 12H5" /><path d="m11 18-6-6 6-6" /></svg>信息中心</a>
       </div>
     </header>
@@ -142,7 +145,7 @@ export default function App() {
           </div>
           <div className="ledger-hero-stats">
             <div className="hero-stat"><b className="num">{rows.length}</b><span>在库项目</span></div>
-            <div className="hero-stat"><b className="num">{wechatLeads.length}</b><span>公众号线索</span></div>
+            <div className="hero-stat"><b className="num">{COVERED_MINERALS.size}</b><span>覆盖矿种</span></div>
             <div className="hero-stat"><b className="num">2</b><span>条产品线</span></div>
             <div className="hero-stat" title={'最近抓取：' + lastCrawl}><b className="num">{lastCrawl.slice(0, 10)}</b><span>最近抓取</span></div>
           </div>
@@ -167,7 +170,7 @@ export default function App() {
           <span className="pager"><button type="button" disabled={current <= 1} onClick={() => setPageNum(current - 1)}>上一页</button><button type="button" disabled={current >= totalPages} onClick={() => setPageNum(current + 1)}>下一页</button></span>
         </footer>
         {selected && <Detail item={selected} onClose={() => setSelected(null)} />}
-      </> : page === '公众号线索' ? <WechatPage /> : <SourcePage />}
+      </> : <SourcePage />}
     </section>
     <Feedback />
   </main>;
@@ -325,55 +328,5 @@ function SourcePage() {
       desc={free.length ? '需注册登录、但无需付费即可查看公告正文的平台。' : '当前实测暂无此类平台（实测已知平台要么可匿名、要么需付费会员）；后续发现「注册登录后免费可看正文」的平台将归入此类。'} />
     <SourceSection title="已排除·需付费会员" count={paid.length} entries={paid} tag="需付费会员（不收录）"
       desc="商业聚合/企业查询平台，公告正文需付费会员才能查看。按数据源口径排除：不从此类平台收录数据，仅作了解。" />
-  </div>;
-}
-
-// 公众号线索页（相关即收：设备/竞品相关都收，交易信号单独标注）：只给标题+摘要+日期+公众号名+链接，
-// 正文须点开自看，不作为交易凭证。双路检索合并去重：① 竞品短名走「公众号直搜」② 设备词走「搜狗收录」。
-const TRADE_STATUSES = new Set(['招标公告', '中标候选人', '已中标', '已签约', '已交付', '已投运']);
-function WechatPage() {
-  const [line, setLine] = useState('全部');
-  const [via, setVia] = useState('全部');
-  const [signalType, setSignalType] = useState('全部');
-  const sorted = useMemo(() => [...wechatLeads].sort((a, b) => String(b.publishDate || '').localeCompare(String(a.publishDate || ''))), []);
-  const filtered = sorted.filter(item =>
-    (line === '全部' || item.line === line)
-    && (via === '全部' || item.via === via)
-    && (signalType === '全部' || (signalType === '交易信号' ? TRADE_STATUSES.has(item.bidStatus) : !TRADE_STATUSES.has(item.bidStatus))));
-  const options = key => ['全部', ...new Set(sorted.map(item => item[key]).filter(Boolean))];
-  const select = (value, setter, key) => <Dropdown value={value} options={options(key)} onChange={setter} />;
-  const viaTag = value => value === '公众号直搜' ? 'wx-via-account' : value === '搜狗收录' ? 'wx-via-sogou' : 'wx-via-account';
-  // 搜狗中转是短链，几天后基本都会失效或撞上反爬页；mp.weixin 才是永久链接
-  const isDurableLink = url => /mp\.weixin\.qq\.com/i.test(url || '');
-  return <div className="wechat-page">
-    <div className="wx-banner">
-      <b>公众号线索雷达（相关即收）</b>
-      <span>设备/竞品相关的公众号文章都收录，只采标题 / 摘要 / 日期 / 公众号名 / 链接——微信公众号不开放接口（官方不提供文章检索与正文获取），搜索引擎也只能收录标题与摘要，请点击标题跳转原文自行查看。交易信号单独标注（"信号"列可筛选），<b>本区仅作线索雷达，不作为交易凭证</b>，正式入账须回官方公告核验。</span>
-      <span className="wx-legend">
-        <i className="wx-dot wx-via-account"></i>公众号直搜（竞品名）
-        <i className="wx-dot wx-via-sogou"></i>搜狗收录（第三方数据源）
-        <b className="wx-legend-tip">搜狗收录的是中转短链，发布几天后基本都会失效——遇到打不开的，按标题下方提示在微信里搜公众号名看历史消息即可。</b>
-      </span>
-    </div>
-    <div className="filters">
-      <div className="f-item"><span>产品线</span>{select(line, setLine, 'line')}</div>
-      <div className="f-item"><span>检索路径</span>{select(via, setVia, 'via')}</div>
-      <div className="f-item"><span>信号</span><Dropdown value={signalType} options={['全部', '交易信号', '非交易动态']} onChange={setSignalType} /></div>
-      <span className="wx-total">共 {filtered.length} 条线索</span>
-    </div>
-    <div className="tablebox wx-tablebox"><table><thead><tr>{WECHAT_COLUMNS.map(item => <th key={item}>{item}</th>)}</tr></thead>
-      <tbody>{filtered.map(item => <tr key={item.url}>
-        <td data-label="发布日期">{item.publishDate}</td>
-        <td data-label="公众号">{item.account || '未披露'}</td>
-        <td className="wx-title" data-label="标题">{isDurableLink(item.url)
-          ? <a href={item.url} target="_blank" rel="noreferrer">{item.title} ↗</a>
-          : <a className="wx-temp-link" href={item.url} target="_blank" rel="noreferrer">{item.title} ↗</a>}
-          {!isDurableLink(item.url) && <span className="wx-link-note">搜狗中转短链，多数发布后几天即失效。请在微信「搜一搜」{item.account ? `公众号「${item.account}」` : '该公众号'}，查看历史消息里的原文。</span>}
-          {item.summary ? <span className="wx-summary">{item.summary}</span> : null}</td>
-        <td data-label="产品线">{item.line}</td>
-        <td data-label="信号"><span className="wx-signal">{item.bidStatus}</span></td>
-        <td data-label="检索路径"><span className={`wx-via ${viaTag(item.via)}`}>{item.via}</span></td>
-      </tr>)}</tbody></table></div>
-    <footer><span>公众号线索共 {filtered.length} 条　|　微信公众号不开放接口，点标题跳转原文查看　|　搜狗中转短链会失效，打不开请按标题下方提示在微信里搜公众号名</span></footer>
   </div>;
 }
