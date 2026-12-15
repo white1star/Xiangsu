@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-15T04:54:37.862Z",
+  "generatedAt": "2026-12-15T10:50:26.460Z",
   "mode": "weekly",
-  "rulesVersion": "rv-329636b690",
+  "rulesVersion": "rv-e07f37a835",
   "window": {
     "from": "2026-12-01",
     "to": "2026-12-15"
@@ -78,45 +78,17 @@
     ]
   },
   "bidOpenAudit": {
-    "generatedAt": "2026-12-15T04:54:37.862Z",
+    "generatedAt": "2026-12-15T10:50:26.460Z",
     "today": "2026-12-15",
     "backfilledOpenDates": 0,
     "summary": {
-      "total": 56,
-      "opened": 29,
-      "upcoming": 3,
-      "undisclosed": 24,
-      "resultGap": 14
+      "total": 44,
+      "opened": 25,
+      "upcoming": 0,
+      "undisclosed": 19,
+      "resultGap": 16
     },
     "entries": [
-      {
-        "title": "白云铁矿干选系统新增固定式破碎系统项目双筒干选机招标",
-        "publishDate": "2026-12-04",
-        "bidOpenDate": "2026-12-28",
-        "openStatus": "待开标",
-        "resultGap": false
-      },
-      {
-        "title": "白云铁矿干选系统新增固定式破碎系统项目单缸液压圆锥破碎机招标",
-        "publishDate": "2026-12-02",
-        "bidOpenDate": "2026-12-23",
-        "openStatus": "待开标",
-        "resultGap": false
-      },
-      {
-        "title": "白云铁矿干选系统新增固定式破碎系统项目双层香蕉筛招标",
-        "publishDate": "2026-12-02",
-        "bidOpenDate": "2026-12-24",
-        "openStatus": "待开标",
-        "resultGap": false
-      },
-      {
-        "title": "白云铁矿干选系统新增固定式破碎系统项目监理招标招标公告",
-        "publishDate": "2026-11-13",
-        "bidOpenDate": "2026-11-20",
-        "openStatus": "已开标",
-        "resultGap": false
-      },
       {
         "title": "内蒙古山金昶泰矿业有限责任公司智能分选系统项目招标公告",
         "publishDate": "2026-11-11",
@@ -125,45 +97,10 @@
         "resultGap": false
       },
       {
-        "title": "东庞矿北井9224工作面智能选矸系统安装服务项目招标公告",
-        "publishDate": "2026-11-09",
-        "bidOpenDate": null,
-        "openStatus": "未披露",
-        "resultGap": false
-      },
-      {
-        "title": "北京中煤煤炭洗选技术有限公司细粒风氧化煤高效智能分选回收与利用服务项目",
-        "publishDate": "2026-11-02",
-        "bidOpenDate": null,
-        "openStatus": "未披露",
-        "resultGap": false
-      },
-      {
-        "title": "白云铁矿干选系统新增固定式破碎系统项目监理服务招标公告",
-        "publishDate": "2026-10-27",
-        "bidOpenDate": "2026-11-03",
-        "openStatus": "已开标",
-        "resultGap": false
-      },
-      {
         "title": "安沟钼多金属矿选矿工程智能抛废（X射线智能分选）工艺运营合作项目招标",
         "publishDate": "2026-10-23",
         "bidOpenDate": "2026-10-23",
         "openStatus": "已开标",
-        "resultGap": false
-      },
-      {
-        "title": "【唐山研究院】某干选项目除尘系统采购【重新招标】项目公告",
-        "publishDate": "2026-10-12",
-        "bidOpenDate": null,
-        "openStatus": "未披露",
-        "resultGap": false
-      },
-      {
-        "title": "白云铁矿干选系统新增固定式破碎系统项目施工招标",
-        "publishDate": "2026-09-30",
-        "bidOpenDate": null,
-        "openStatus": "未披露",
         "resultGap": false
       },
       {
@@ -202,13 +139,6 @@
         "resultGap": false
       },
       {
-        "title": "【华能煤业公司扎赉诺尔煤业有限责任公司智能选矸及设备检修配件招标项目】招标公告",
-        "publishDate": "2026-09-15",
-        "bidOpenDate": "2026-10-12",
-        "openStatus": "已开标",
-        "resultGap": true
-      },
-      {
         "title": "【沈阳设计院】贵州天润矿业有限公司白布煤矿选煤厂项目EPC总承包-干选机采购项目公告",
         "publishDate": "2026-09-15",
         "bidOpenDate": "2026-10-08",
@@ -228,13 +158,6 @@
         "bidOpenDate": "2026-09-15",
         "openStatus": "已开标",
         "resultGap": true
-      },
-      {
-        "title": "河南省科学院应用物理研究所有限公司智能干选结构件及备件采购项目招标公告",
-        "publishDate": "2026-09-02",
-        "bidOpenDate": "2026-09-23",
-        "openStatus": "已开标",
-        "resultGap": false
       },
       {
         "title": "拜城县峰峰煤焦化有限公司2026年设备购置（第十四批）智能干选机采购招标公告",
@@ -283,7 +206,7 @@
         "publishDate": "2026-08-22",
         "bidOpenDate": "2026-09-02",
         "openStatus": "已开标",
-        "resultGap": false
+        "resultGap": true
       },
       {
         "title": "江苏省矿业工程集团有限公司安装分公司 榆树田煤矿项目部智能干选系统智能干选机采购 招标公告（重新公告）",
@@ -318,14 +241,14 @@
         "publishDate": "2026-08-12",
         "bidOpenDate": "2026-08-22",
         "openStatus": "已开标",
-        "resultGap": false
+        "resultGap": true
       },
       {
         "title": "崇信县百贯沟煤业有限公司手选皮带TDS智能选矸系统采购及安装招标公告",
         "publishDate": "2026-08-01",
         "bidOpenDate": "2026-08-11",
         "openStatus": "已开标",
-        "resultGap": false
+        "resultGap": true
       },
       {
         "title": "山西汾西正升煤业有限责任公司动筛车间改造和智能干选系统改造设计采购公告",
@@ -440,13 +363,6 @@
         "resultGap": false
       },
       {
-        "title": "思茅山水保护盖等配件采购项目公开询比价公告（好朋友设备配件）",
-        "publishDate": "2026-03-03",
-        "bidOpenDate": null,
-        "openStatus": "未披露",
-        "resultGap": false
-      },
-      {
         "title": "山西潞安矿业（集团）有限责任公司古城煤矿井下矸石智能分选系统和不可利用矸石充填系统工程（阶段一）设备安装项目招标公告",
         "publishDate": "2026-02-11",
         "bidOpenDate": "2026-03-13",
@@ -489,11 +405,13 @@
       "name": "全国公共资源交易平台",
       "status": "ok",
       "pagesScanned": 22,
-      "discovered": 15,
+      "discovered": 17,
       "accepted": 0,
       "failReason": null,
-      "notes": [],
-      "checkedAt": "2026-12-15T04:34:53.979Z"
+      "notes": [
+        "规则级范围过滤 3 条"
+      ],
+      "checkedAt": "2026-12-15T10:30:54.679Z"
     },
     {
       "id": "ccteg-goods",
@@ -504,7 +422,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:35:32.026Z"
+      "checkedAt": "2026-12-15T10:31:36.851Z"
     },
     {
       "id": "ccteg-all",
@@ -515,7 +433,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:35:39.355Z"
+      "checkedAt": "2026-12-15T10:31:44.189Z"
     },
     {
       "id": "gsei-results",
@@ -526,7 +444,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:35:46.476Z"
+      "checkedAt": "2026-12-15T10:31:51.410Z"
     },
     {
       "id": "chnenergy-zbgg",
@@ -537,7 +455,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:35:50.731Z"
+      "checkedAt": "2026-12-15T10:31:55.654Z"
     },
     {
       "id": "zmzb-hw",
@@ -548,7 +466,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:35:52.110Z"
+      "checkedAt": "2026-12-15T10:31:57.091Z"
     },
     {
       "id": "mtzbw-leads",
@@ -559,7 +477,7 @@
       "accepted": 0,
       "failReason": "fetch failed",
       "notes": [],
-      "checkedAt": "2026-12-15T04:35:56.632Z"
+      "checkedAt": "2026-12-15T10:32:02.089Z"
     },
     {
       "id": "ccgp-search",
@@ -570,7 +488,7 @@
       "accepted": 0,
       "failReason": "平台反爬拦截（频繁访问/验证提示），未绕过，等待下次重试",
       "notes": [],
-      "checkedAt": "2026-12-15T04:36:47.622Z"
+      "checkedAt": "2026-12-15T10:32:53.074Z"
     },
     {
       "id": "gsnhcg-zbgg",
@@ -581,7 +499,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:36:47.744Z"
+      "checkedAt": "2026-12-15T10:32:53.136Z"
     },
     {
       "id": "gsnhcg-zhb",
@@ -592,7 +510,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:36:51.994Z"
+      "checkedAt": "2026-12-15T10:32:57.405Z"
     },
     {
       "id": "gsnhcg-zjgg",
@@ -603,7 +521,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:36:56.165Z"
+      "checkedAt": "2026-12-15T10:33:01.591Z"
     },
     {
       "id": "shanxi-ggzy-gc",
@@ -614,7 +532,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:37:00.333Z"
+      "checkedAt": "2026-12-15T10:33:05.773Z"
     },
     {
       "id": "shaanxi-ggzy-zb",
@@ -625,7 +543,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:37:01.513Z"
+      "checkedAt": "2026-12-15T10:33:07.000Z"
     },
     {
       "id": "shaanxi-ggzy-zj",
@@ -636,7 +554,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:37:02.365Z"
+      "checkedAt": "2026-12-15T10:33:07.858Z"
     },
     {
       "id": "nmg-ggzy-jy",
@@ -647,7 +565,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:37:03.191Z"
+      "checkedAt": "2026-12-15T10:33:08.691Z"
     },
     {
       "id": "xinjiang-ggzy-jy",
@@ -658,7 +576,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:37:04.165Z"
+      "checkedAt": "2026-12-15T10:33:09.657Z"
     },
     {
       "id": "guizhou-ggzy-gc",
@@ -669,7 +587,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:37:05.172Z"
+      "checkedAt": "2026-12-15T10:33:10.715Z"
     },
     {
       "id": "hlj-ggzy-zb",
@@ -680,7 +598,7 @@
       "accepted": 0,
       "failReason": "fetch failed",
       "notes": [],
-      "checkedAt": "2026-12-15T04:37:06.210Z"
+      "checkedAt": "2026-12-15T10:33:11.700Z"
     },
     {
       "id": "hlj-ggzy-zj",
@@ -691,7 +609,7 @@
       "accepted": 0,
       "failReason": "fetch failed",
       "notes": [],
-      "checkedAt": "2026-12-15T04:37:36.313Z"
+      "checkedAt": "2026-12-15T10:33:41.814Z"
     },
     {
       "id": "sichuan-ggzy-jy",
@@ -702,7 +620,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:38:06.418Z"
+      "checkedAt": "2026-12-15T10:34:11.925Z"
     },
     {
       "id": "liaoning-ggzy-jy",
@@ -713,7 +631,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:38:07.373Z"
+      "checkedAt": "2026-12-15T10:34:12.852Z"
     },
     {
       "id": "qinghai-ggzy-jy",
@@ -724,7 +642,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:38:08.397Z"
+      "checkedAt": "2026-12-15T10:34:13.884Z"
     },
     {
       "id": "jinneng-ggzy-gg",
@@ -735,7 +653,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:38:09.279Z"
+      "checkedAt": "2026-12-15T10:34:14.767Z"
     },
     {
       "id": "xjyg-ggzy-zb",
@@ -746,7 +664,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:38:10.151Z"
+      "checkedAt": "2026-12-15T10:34:15.629Z"
     },
     {
       "id": "xjyg-ggzy-zj",
@@ -757,18 +675,18 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:38:11.179Z"
+      "checkedAt": "2026-12-15T10:34:16.662Z"
     },
     {
       "id": "ego-chinacoal-notice",
       "name": "中煤易购采购一体化平台（公告查询）",
       "status": "ok",
       "pagesScanned": 14,
-      "discovered": 24,
+      "discovered": 12,
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:38:12.037Z"
+      "checkedAt": "2026-12-15T10:34:17.521Z"
     },
     {
       "id": "powerchina-notice",
@@ -779,7 +697,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:39:35.588Z"
+      "checkedAt": "2026-12-15T10:35:35.144Z"
     },
     {
       "id": "powerchina-result",
@@ -790,7 +708,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:40:30.358Z"
+      "checkedAt": "2026-12-15T10:36:27.434Z"
     },
     {
       "id": "cgs-zabxx",
@@ -801,7 +719,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:41:23.889Z"
+      "checkedAt": "2026-12-15T10:37:18.961Z"
     },
     {
       "id": "cgs-zobxx",
@@ -812,7 +730,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:41:24.930Z"
+      "checkedAt": "2026-12-15T10:37:19.937Z"
     },
     {
       "id": "baohua-invite",
@@ -823,7 +741,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:41:25.812Z"
+      "checkedAt": "2026-12-15T10:37:20.812Z"
     },
     {
       "id": "baohua-result",
@@ -834,7 +752,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:42:39.866Z"
+      "checkedAt": "2026-12-15T10:38:34.567Z"
     },
     {
       "id": "yfbzb-invite",
@@ -844,8 +762,10 @@
       "discovered": 30,
       "accepted": 0,
       "failReason": null,
-      "notes": [],
-      "checkedAt": "2026-12-15T04:43:53.784Z"
+      "notes": [
+        "规则级范围过滤 7 条"
+      ],
+      "checkedAt": "2026-12-15T10:39:48.276Z"
     },
     {
       "id": "yfbzb-win",
@@ -856,7 +776,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:43:54.839Z"
+      "checkedAt": "2026-12-15T10:39:49.276Z"
     },
     {
       "id": "datang-coal-bulletin",
@@ -867,7 +787,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:43:55.944Z"
+      "checkedAt": "2026-12-15T10:39:50.380Z"
     },
     {
       "id": "sdny-xunjia",
@@ -878,7 +798,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:43:58.746Z"
+      "checkedAt": "2026-12-15T10:39:53.147Z"
     },
     {
       "id": "sdny-result",
@@ -889,7 +809,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:44:03.672Z"
+      "checkedAt": "2026-12-15T10:39:58.026Z"
     },
     {
       "id": "sogou-wechat",
@@ -902,7 +822,7 @@
       "notes": [
         "回看窗口：2026-01-01 ~ 2026-12-15"
       ],
-      "checkedAt": "2026-12-15T04:44:08.197Z"
+      "checkedAt": "2026-12-15T10:40:02.460Z"
     },
     {
       "id": "qinyuan-invite",
@@ -913,18 +833,18 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:46:37.698Z"
+      "checkedAt": "2026-12-15T10:42:35.368Z"
     },
     {
       "id": "qinyuan-result",
       "name": "秦源招标电子招标平台（陕煤·中标公示/中标公告）",
       "status": "ok",
       "pagesScanned": 6,
-      "discovered": 1,
+      "discovered": 2,
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:46:42.409Z"
+      "checkedAt": "2026-12-15T10:42:40.504Z"
     },
     {
       "id": "ceec-zbgg",
@@ -935,7 +855,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:46:48.057Z"
+      "checkedAt": "2026-12-15T10:42:46.726Z"
     },
     {
       "id": "cninfo-listed",
@@ -946,18 +866,20 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:46:49.424Z"
+      "checkedAt": "2026-12-15T10:42:48.078Z"
     },
     {
       "id": "ebnew-search",
       "name": "必联网（关键词检索）",
       "status": "ok",
       "pagesScanned": 14,
-      "discovered": 53,
+      "discovered": 54,
       "accepted": 0,
       "failReason": null,
-      "notes": [],
-      "checkedAt": "2026-12-15T04:46:49.747Z"
+      "notes": [
+        "规则级范围过滤 8 条"
+      ],
+      "checkedAt": "2026-12-15T10:42:48.554Z"
     },
     {
       "id": "huaneng-search",
@@ -970,7 +892,7 @@
       "notes": [
         "未找到 Scrapling 运行环境（本地 .venv），本规则跳过（CI 环境预期）"
       ],
-      "checkedAt": "2026-12-15T04:47:37.998Z"
+      "checkedAt": "2026-12-15T10:43:35.585Z"
     },
     {
       "id": "ccteg-invite-goods",
@@ -981,7 +903,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:47:37.998Z"
+      "checkedAt": "2026-12-15T10:43:35.585Z"
     },
     {
       "id": "hbcoal-notice",
@@ -992,7 +914,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:47:45.824Z"
+      "checkedAt": "2026-12-15T10:43:43.559Z"
     },
     {
       "id": "ebidding-search",
@@ -1003,7 +925,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:48:32.911Z"
+      "checkedAt": "2026-12-15T10:44:30.641Z"
     },
     {
       "id": "shihuan-search",
@@ -1014,7 +936,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:49:04.130Z"
+      "checkedAt": "2026-12-15T10:45:01.603Z"
     },
     {
       "id": "sub-chnenergy",
@@ -1025,7 +947,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:49:34.408Z"
+      "checkedAt": "2026-12-15T10:45:33.375Z"
     },
     {
       "id": "sub-zmzb",
@@ -1036,7 +958,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:49:41.337Z"
+      "checkedAt": "2026-12-15T10:45:42.224Z"
     },
     {
       "id": "sub-ccteg",
@@ -1047,7 +969,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:49:50.233Z"
+      "checkedAt": "2026-12-15T10:45:51.344Z"
     },
     {
       "id": "sub-jzbidding",
@@ -1058,7 +980,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:50:02.807Z"
+      "checkedAt": "2026-12-15T10:46:03.929Z"
     },
     {
       "id": "sub-gsnhcg",
@@ -1069,7 +991,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:50:34.062Z"
+      "checkedAt": "2026-12-15T10:46:35.166Z"
     },
     {
       "id": "sub-gsei",
@@ -1080,7 +1002,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:50:45.369Z"
+      "checkedAt": "2026-12-15T10:46:46.465Z"
     },
     {
       "id": "sub-sxzwfw",
@@ -1091,7 +1013,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:50:48.321Z"
+      "checkedAt": "2026-12-15T10:46:49.344Z"
     },
     {
       "id": "sub-sxbid",
@@ -1102,18 +1024,18 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:50:57.442Z"
+      "checkedAt": "2026-12-15T10:46:54.491Z"
     },
     {
       "id": "sub-ebnew",
       "name": "必联网（订阅）",
       "status": "ok",
       "pagesScanned": 1,
-      "discovered": 1,
+      "discovered": 0,
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:51:00.109Z"
+      "checkedAt": "2026-12-15T10:46:57.200Z"
     },
     {
       "id": "sub-vendor-tsshenzhou",
@@ -1124,7 +1046,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:51:03.658Z"
+      "checkedAt": "2026-12-15T10:46:59.456Z"
     },
     {
       "id": "sub-vendor-haiwang",
@@ -1135,7 +1057,7 @@
       "accepted": 0,
       "failReason": "fetch failed",
       "notes": [],
-      "checkedAt": "2026-12-15T04:51:07.609Z"
+      "checkedAt": "2026-12-15T10:47:03.421Z"
     },
     {
       "id": "sub-vendor-haina",
@@ -1146,7 +1068,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:51:38.046Z"
+      "checkedAt": "2026-12-15T10:47:33.930Z"
     },
     {
       "id": "sub-vendor-dfmc",
@@ -1157,7 +1079,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:51:42.937Z"
+      "checkedAt": "2026-12-15T10:47:40.071Z"
     },
     {
       "id": "sub-vendor-jinshi",
@@ -1168,7 +1090,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:51:45.777Z"
+      "checkedAt": "2026-12-15T10:47:42.974Z"
     },
     {
       "id": "sub-vendor-nuctech",
@@ -1179,7 +1101,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:51:51.568Z"
+      "checkedAt": "2026-12-15T10:47:49.404Z"
     },
     {
       "id": "sub-vendor-gzfriend",
@@ -1190,7 +1112,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:51:55.395Z"
+      "checkedAt": "2026-12-15T10:47:53.163Z"
     },
     {
       "id": "sub-vendor-chinataiho",
@@ -1201,18 +1123,18 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:51:58.587Z"
+      "checkedAt": "2026-12-15T10:47:56.357Z"
     },
     {
       "id": "sub-vendor-meiteng",
       "name": "美腾科技官网·美腾新闻（订阅）",
       "status": "ok",
       "pagesScanned": 2,
-      "discovered": 1,
+      "discovered": 0,
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:52:01.627Z"
+      "checkedAt": "2026-12-15T10:47:59.345Z"
     },
     {
       "id": "sub-vendor-holysort",
@@ -1223,7 +1145,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:52:05.715Z"
+      "checkedAt": "2026-12-15T10:48:01.834Z"
     },
     {
       "id": "sub-vendor-abtrobot",
@@ -1234,7 +1156,7 @@
       "accepted": 0,
       "failReason": null,
       "notes": [],
-      "checkedAt": "2026-12-15T04:52:08.038Z"
+      "checkedAt": "2026-12-15T10:48:04.213Z"
     }
   ],
   "coveredByNational": [
@@ -1262,13 +1184,13 @@
     "total": 29
   },
   "totals": {
-    "discovered": 157,
+    "discovered": 147,
     "accepted": 0,
     "acceptedWithAmount": 0,
     "vendorAccepted": 0,
-    "pendingReviewAdded": 1,
+    "pendingReviewAdded": 0,
     "wechatLeadAdded": 0,
-    "rejected": 93,
+    "rejected": 83,
     "reEnriched": 80
   },
   "rejected": [
@@ -1303,12 +1225,6 @@
       "reason": "发布日期早于2026-01-01"
     },
     {
-      "title": "TDS智能干选机射线装置等配件采购公告",
-      "url": "https://ego.chinacoal.com/announcementInquiryDetail?id=1042924686753845248",
-      "source": "中煤易购采购一体化平台（公告查询）",
-      "reason": "发布日期早于2026-01-01"
-    },
-    {
       "title": "TDS智能干选机电磁阀采购公告",
       "url": "https://ego.chinacoal.com/announcementInquiryDetail?id=1042323451913183232",
       "source": "中煤易购采购一体化平台（公告查询）",
@@ -1317,12 +1233,6 @@
     {
       "title": "平凉新安煤业有限责任公司智能选矸初步设计（二次）招标公告",
       "url": "https://www.ebnew.com/businessShow/685943250.html",
-      "source": "必联网（关键词检索）",
-      "reason": "发布日期早于2026-01-01"
-    },
-    {
-      "title": "ZMXJ2023-06040-PJ22扎赉诺尔煤业有限责任公司2季度PJ-23智能选矸设备配件采购项目延期询价公告",
-      "url": "https://www.ebnew.com/businessShow/685847306.html",
       "source": "必联网（关键词检索）",
       "reason": "发布日期早于2026-01-01"
     },
@@ -1435,6 +1345,18 @@
       "reason": "与两类设备无关或命中排除规则"
     },
     {
+      "title": "苏州威微电子材料有限公司分选机采购项目招标公告",
+      "url": "https://www.ggzy.gov.cn/information/deal/html/b/0067/0101/20261215/006766ed2b37ac784848aea20d008af2c2c5.html",
+      "source": "全国公共资源交易平台（中国远东国际招标有限公司电科招采平台）",
+      "reason": "与两类设备无关或命中排除规则"
+    },
+    {
+      "title": "中国石油化工股份有限公司北京燕山分公司燕山石化2026年电磁分选机配件49192询比采购预成交公示",
+      "url": "https://www.ggzy.gov.cn/information/deal/html/b/0067/0104/20261215/0067714fe9d21ea14d42b6ea0e6341a9079a.html",
+      "source": "全国公共资源交易平台（中国石化物资采购电子商务平台）",
+      "reason": "与两类设备无关或命中排除规则"
+    },
+    {
       "title": "中国电子科技集团公司第十三研究所全自动PD分选机采购成交候选人公示",
       "url": "https://www.ggzy.gov.cn/information/deal/html/b/0067/0104/20261214/006705ba6bfcf2ef4fea96bc69b4c2ce3301.html",
       "source": "全国公共资源交易平台（中国远东国际招标有限公司电科招采平台）",
@@ -1477,50 +1399,8 @@
       "reason": "与两类设备无关或命中排除规则"
     },
     {
-      "title": "分选机配件采购公告",
-      "url": "https://ego.chinacoal.com/announcementInquiryDetail?id=1042281064518832128",
-      "source": "中煤易购采购一体化平台（公告查询）",
-      "reason": "与两类设备无关或命中排除规则"
-    },
-    {
-      "title": "分选机配件采购公告",
-      "url": "https://ego.chinacoal.com/announcementInquiryDetail?id=1042290438020714496",
-      "source": "中煤易购采购一体化平台（公告查询）",
-      "reason": "与两类设备无关或命中排除规则"
-    },
-    {
       "title": "分选机后轴机械密封采购公告",
       "url": "https://ego.chinacoal.com/announcementInquiryDetail?id=1042289675778498560",
-      "source": "中煤易购采购一体化平台（公告查询）",
-      "reason": "与两类设备无关或命中排除规则"
-    },
-    {
-      "title": "分选机配件采购公告",
-      "url": "https://ego.chinacoal.com/announcementInquiryDetail?id=1042922256189321216",
-      "source": "中煤易购采购一体化平台（公告查询）",
-      "reason": "与两类设备无关或命中排除规则"
-    },
-    {
-      "title": "分选机配件采购公告",
-      "url": "https://ego.chinacoal.com/announcementInquiryDetail?id=1042922317812035584",
-      "source": "中煤易购采购一体化平台（公告查询）",
-      "reason": "与两类设备无关或命中排除规则"
-    },
-    {
-      "title": "分选机配件采购公告",
-      "url": "https://ego.chinacoal.com/announcementInquiryDetail?id=1042313605976084480",
-      "source": "中煤易购采购一体化平台（公告查询）",
-      "reason": "与两类设备无关或命中排除规则"
-    },
-    {
-      "title": "分选机配件采购公告",
-      "url": "https://ego.chinacoal.com/announcementInquiryDetail?id=1042316437152256000",
-      "source": "中煤易购采购一体化平台（公告查询）",
-      "reason": "与两类设备无关或命中排除规则"
-    },
-    {
-      "title": "分选机配件采购公告",
-      "url": "https://ego.chinacoal.com/announcementInquiryDetail?id=1042332082931474432",
       "source": "中煤易购采购一体化平台（公告查询）",
       "reason": "与两类设备无关或命中排除规则"
     },
@@ -1531,38 +1411,14 @@
       "reason": "与两类设备无关或命中排除规则"
     },
     {
-      "title": "分选机配件采购公告",
-      "url": "https://ego.chinacoal.com/announcementInquiryDetail?id=1042965726294626304",
-      "source": "中煤易购采购一体化平台（公告查询）",
-      "reason": "与两类设备无关或命中排除规则"
-    },
-    {
       "title": "分选机配件（四川川工密封科技公司）采购公告",
       "url": "https://ego.chinacoal.com/announcementInquiryDetail?id=1042982854398799872",
       "source": "中煤易购采购一体化平台（公告查询）",
       "reason": "与两类设备无关或命中排除规则"
     },
     {
-      "title": "分选机配件采购公告",
-      "url": "https://ego.chinacoal.com/announcementInquiryDetail?id=1042982892687511552",
-      "source": "中煤易购采购一体化平台（公告查询）",
-      "reason": "与两类设备无关或命中排除规则"
-    },
-    {
-      "title": "分选机配件采购公告",
-      "url": "https://ego.chinacoal.com/announcementInquiryDetail?id=1043135302806458368",
-      "source": "中煤易购采购一体化平台（公告查询）",
-      "reason": "与两类设备无关或命中排除规则"
-    },
-    {
       "title": "分选机配件（四川川工密封科技公司）采购公告",
       "url": "https://ego.chinacoal.com/announcementInquiryDetail?id=1043959348180299776",
-      "source": "中煤易购采购一体化平台（公告查询）",
-      "reason": "与两类设备无关或命中排除规则"
-    },
-    {
-      "title": "分选机配件采购公告",
-      "url": "https://ego.chinacoal.com/announcementInquiryDetail?id=1043973688075862016",
       "source": "中煤易购采购一体化平台（公告查询）",
       "reason": "与两类设备无关或命中排除规则"
     },
@@ -1651,6 +1507,12 @@
       "reason": "与两类设备无关或命中排除规则"
     },
     {
+      "title": "袁大滩煤矿洗选矸石综合利用处置项目成交结果公示",
+      "url": "https://qyzb.shccmg.com/cms/default/webfile/zbgg/20261215/1317516299374428160.html",
+      "source": "秦源招标电子招标平台（陕煤·中标公示/中标公告）· 中标公告",
+      "reason": "与两类设备无关或命中排除规则"
+    },
+    {
       "title": "崇信县百贯沟煤业有限公司手选皮带TDS智能选矸系统采购及安装澄清公告",
       "url": "https://www.ebnew.com/businessShow/709727385.html",
       "source": "必联网（关键词检索）",
@@ -1671,12 +1533,6 @@
     {
       "title": "YNJZZB2023-09：永仁县招银水果数字化光电分选设备项目终止公告",
       "url": "https://www.ebnew.com/businessShow/684567056.html",
-      "source": "必联网（关键词检索）",
-      "reason": "公告类型不在收录范围（如流标/废标/资格预审）"
-    },
-    {
-      "title": "北京中煤煤炭洗选技术有限公司细粒风氧化煤高效智能分选回收与利用服务项目",
-      "url": "https://www.ebnew.com/businessShow/710537263.html",
       "source": "必联网（关键词检索）",
       "reason": "公告类型不在收录范围（如流标/废标/资格预审）"
     },
@@ -1765,6 +1621,12 @@
       "reason": "与两类设备无关或命中排除规则"
     },
     {
+      "title": "激光选区熔化成形设备维修和保养服务中标公告",
+      "url": "https://www.ebnew.com/businessShow/711116699.html",
+      "source": "必联网（关键词检索）",
+      "reason": "与两类设备无关或命中排除规则"
+    },
+    {
       "title": "太原理工大学公开招标金属激光选区熔粉增材制造设备结果公告",
       "url": "https://www.ebnew.com/businessShow/710917539.html",
       "source": "必联网（关键词检索）",
@@ -1813,8 +1675,8 @@
       "reason": "公告类型不在收录范围（如流标/废标/资格预审）"
     },
     {
-      "title": "深圳市金洲精工科技股份有限公司2026年第二批钻径分选机采购项目（重新招标）评标结果公示公告(1)",
-      "url": "https://www.ebnew.com/businessShow/711030553.html",
+      "title": "深圳市金洲精工科技股份有限公司2026年第二批钻径分选机采购项目（重新招标）中标结果公告(1)",
+      "url": "https://www.ebnew.com/businessShow/711116720.html",
       "source": "必联网（关键词检索）",
       "reason": "与两类设备无关或命中排除规则"
     },

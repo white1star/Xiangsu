@@ -834,7 +834,7 @@
     "id": "auto-aHR0cHM6Ly93d3cuZWJuZX",
     "bidOpenDate": "2026-09-02",
     "openStatus": "已开标",
-    "resultGap": false
+    "resultGap": true
   },
   {
     "title": "江苏省矿业工程集团有限公司安装分公司 榆树田煤矿项目部智能干选系统智能干选机采购 招标公告（重新公告）",
@@ -984,7 +984,7 @@
     "id": "auto-aHR0cHM6Ly93d3cuZWJuZX",
     "bidOpenDate": "2026-08-22",
     "openStatus": "已开标",
-    "resultGap": false
+    "resultGap": true
   },
   {
     "title": "山东黄金矿业（玲珑）有限公司光电智能分选机采购项目中标候选人公示",
@@ -1045,7 +1045,7 @@
     "mineral": "煤",
     "amount": "1643.15万元(中标/签约价)",
     "budget": null,
-    "buyer": "甘肃靖煤能源有限公司",
+    "buyer": "甘肃靖煤能源有限公司红会第一煤矿",
     "procurement": "smt [公开招标] 甘肃靖煤能源有限公司红会第一煤矿分公司智能干选系统PC总承包项目[中标结果公告] 发布时间：2026-08-03 信息来源： 阅读次数： 项目信息 --> 招标（预审",
     "bidOpenDate": null,
     "bid": "已中标",
@@ -1134,7 +1134,7 @@
     "id": "auto-aHR0cHM6Ly93d3cuZWJuZX",
     "bidOpenDate": "2026-08-11",
     "openStatus": "已开标",
-    "resultGap": false
+    "resultGap": true
   },
   {
     "title": "阿舍勒铜业废石光电分选项目落地（引进霍里思特K108智能分选设备）",
@@ -1194,7 +1194,7 @@
     "mineral": "煤",
     "amount": "1643.14万元(候选报价)",
     "budget": null,
-    "buyer": "甘肃靖煤能源有限公司",
+    "buyer": "甘肃靖煤能源有限公司红会第一煤矿",
     "procurement": "smt [公开招标] 甘肃靖煤能源有限公司红会第一煤矿分公司智能干选系统PC总承包项目[中标候选人公示] 发布时间：2026-07-28 信息来源： 阅读次数： 项目信息 --> 招标（预",
     "bidOpenDate": null,
     "bid": "中标候选人",
@@ -1529,7 +1529,7 @@
     "confidence": "高",
     "evidence": "晋能控股招标采购平台莲盛智能煤矸石分选系统(IDS-2400)筛选运维及矸石破碎倒运外委承包(2026)招标（2026-07-07首招、2026-07-22二次招标）：莲盛煤业（朔州平鲁）智能煤矸石分选系统为存量设备（IDS-2400），本次为筛选运维及矸石破碎倒运外委承包招标，尚未定标。",
     "competitor": "未定标",
-    "buyer": "莲盛煤业（朔州平鲁）",
+    "buyer": "山西煤炭运销集团莲盛煤业有限公司",
     "mineral": "煤",
     "date": "2026-07-07",
     "procurement": "外委承包招标未披露预算；2026-07-07首次招标、07-22二次招标，未定标",
