@@ -2754,5 +2754,17 @@
     "status": "待复核",
     "note": "仅公开聚合索引，须反查官方原文后才能入高置信台账",
     "firstSeenAt": "2026-12-15T04:52:10.430Z"
+  },
+  {
+    "title": "三一矿干选设备配件询价",
+    "line": "煤炭智能干选设备",
+    "bidStatus": "招标公告",
+    "source": "乙方宝招标网（招标/采购检索·线索）",
+    "publishDate": "2026-12-16",
+    "url": "https://www.yfbzb.com/inviteBid/detail/20261216_657761047.html",
+    "confidence": "中",
+    "status": "待复核",
+    "note": "仅公开聚合索引，须反查官方原文后才能入高置信台账",
+    "firstSeenAt": "2026-12-16T04:47:29.181Z"
   }
 ]
